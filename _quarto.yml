@@ -16,6 +16,7 @@ project:
     - aula_10/
     - aula_11/
     - aula_12/
+    - exer/
 
 website:
   title: "mecanizacao"

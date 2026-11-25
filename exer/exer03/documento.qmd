@@ -1,0 +1,188 @@
+---
+title: "Exercícios"
+subtitle: "Questões sobre semeadura, adubação e pulverização"
+# author: "Gustavo Frosi"
+date: today
+date-format: "DD [de] MMMM [de] YYYY"
+lang: pt
+# abstract: |
+#   Aqui está descrito o passo a passo para realizar cada uma das questões desenvolvidas em sala.
+format:
+  typst:
+    papersize: a4
+    margin:
+      x: 2.5cm
+      top: 3cm
+      bottom: 2.5cm
+    mainfont: "Inter"
+    fontsize: 9pt
+    toc: false
+    number-sections: false
+    toc-title: "Sumário"
+    toc-depth: 2
+    heading-family: "Inter"
+    heading-color: "#0F766E"
+    include-in-header: estilo.typ
+    template-partials:
+      - typst-template.typ
+---
+
+# Questão 1
+
+## Se a densidade de plantas for de 80 mil sementes por hectare, quantas sementes devem ser observadas por metro, em um espaçamento de 0,45 m e germinação de 80%? Se for recomendado 450 kg ha^-1^ de fertilizante, qual a quantidade que deve cair por metro?
+
+# Questão 2
+
+## Um agricultor possui 1200 ha para cultivar. Sabe-se que a densidade de semeadura recomendada é de 160 kg ha^-1^ e a de adubo é de 550 kg ha^-1^. Para realizar o trabalho, o agricultor vai utilizar uma semeadora/adubadora equipada com 10 linhas, perímetro da roda motriz (que transmite os movimentos) de 2,50 m e distância entre linhas de 25 cm.
+
+### Quais as quantidades (kg) de adubo e de sementes que deverão cair em uma regulagem prévia, por linha, se a roda motriz for girada 15 vezes?
+
+### Considerando a área de prova (teste), quais serão as quantidades totais de adubo e de sementes que deverão cair para que sejam atingidos os objetivos do agricultor de semear 160 kg ha^-1^ e de adubar 550 kg ha^-1^?
+
+### Quais as quantidades de sementes e de adubo que o agricultor necessitará comprar para atender a área total de cultivo?
+
+# Questão 3
+
+## Um agrônomo anotou o número de sementes por metro que estava caindo em semeadoras, bem como o espaçamento entre linhas, ao visitar 5 produtores distintos. Analisando cada uma das semeadoras, indique qual o número de plantas por hectare para o qual cada máquina está regulada.
+
+```{=typst}
+#v(0.3em)
+#[
+#set par(justify: false)
+#set text(hyphenate: false)
+#table(
+  columns: (1fr, 1fr, 1fr),
+  align: center + horizon,
+  inset: 7pt,
+  fill: (x, y) => if y == 0 { cor-suave },
+  stroke: (x, y) => if y == 0 { (bottom: 1pt + cor-principal) } else { (bottom: 0.4pt + luma(210)) },
+
+  table.header(
+    [*Amostra*], [*Coletado no teste*], [*Espaçamento*],
+  ),
+
+  [a)], [10 sementes por metro],     [45 cm],
+  [b)], [13 sementes por metro],     [45 cm],
+  [c)], [24 sementes em 2 metros],   [45 cm],
+  [d)], [24 sementes em 2 metros],   [50 cm],
+  [e)], [45 sementes em 4 metros],   [50 cm],
+)
+]
+#v(0.2em)
+```
+
+
+# Questão 4
+
+## Um agrônomo anotou a quantidade de sementes (g) que estava caindo em semeadoras, bem como o espaçamento entre linhas, ao visitar os mesmos 5 produtores anteriores, mas agora em uma época do ano diferente. Analisando cada uma das semeadoras, indique qual a densidade de semeadura (kg ha^-1^) para a qual cada máquina está regulada.
+
+```{=typst}
+#v(0.3em)
+#[
+#set par(justify: false)
+#set text(hyphenate: false)
+#table(
+  columns: (1fr, 1fr, 1fr),
+  align: center + horizon,
+  inset: 7pt,
+  fill: (x, y) => if y == 0 { cor-suave },
+  stroke: (x, y) => if y == 0 { (bottom: 1pt + cor-principal) } else { (bottom: 0.4pt + luma(210)) },
+
+  table.header(
+    [*Amostra*], [*Coletado no teste*], [*Espaçamento*],
+  ),
+
+  [a)], [200 g em uma linha],     [45 cm],
+  [b)], [300 g em uma linha],     [45 cm],
+  [c)], [450 g em uma linha],     [45 cm],
+  [d)], [450 g em uma linha],     [50 cm],
+  [e)], [800 g em duas linhas],   [50 cm],
+)
+]
+#v(0.2em)
+```
+
+
+# Questão 5
+
+## Complete a tabela abaixo, determinando a relação de engrenagens necessária para atingir a dosagem desejada em cada situação e indicando as combinações possíveis com as engrenagens disponíveis na máquina. O teste foi realizado em 50 m.
+
+```{=typst}
+#v(0.3em)
+#[
+#set par(justify: false)
+#set text(hyphenate: false)
+#table(
+  columns: (1fr, 1fr, 1fr, 1fr, 1fr),
+  align: center + horizon,
+  inset: 7pt,
+  fill: (x, y) => if y == 0 { cor-suave },
+  stroke: (x, y) => if y == 0 { (bottom: 1pt + cor-principal) } else { (bottom: 0.4pt + luma(210)) },
+
+  table.header(
+    [*Amostra*], [*Coletado no teste*], [*Relação da máq.*], [*Espaçamento*], [*Dosagem desejada*],
+  ),
+
+  [a)], [200 g], [14/20], [45 cm], [120 kg/ha],
+  [b)], [300 g], [16/20], [45 cm], [150 kg/ha],
+  [c)], [450 g], [20/40], [45 cm], [210 kg/ha],
+  [d)], [450 g], [28/40], [50 cm], [300 kg/ha],
+  [e)], [370 g], [16/28], [50 cm], [400 kg/ha],
+)
+]
+#v(0.2em)
+#text(size: 9.5pt, fill: luma(110))[Engrenagens disponíveis na máquina: 14, 16, 20, 24, 28, 40]
+```
+
+# Questão 6
+
+## Qual deverá ser o volume de aplicação e qual a quantidade de herbicida que deverá ser colocada em um tanque, com capacidade para 600 litros, de um pulverizador equipado com barra de 41 bicos, espaçados em 25 cm? Sabe-se que foi obtida, por bico, uma vazão de 0,50 litros em 25 segundos, na distância de 50 m, e que a dosagem recomendada do herbicida é de 3 litros ha^-1^.
+
+# Questão 7
+
+## Em um pulverizador com capacidade de tanque de 500 litros, barra com 20 bicos, espaçados em 10 cm, foi obtida a vazão de 0,40 litros em 20 segundos, em 30 m de distância. Qual o volume de aplicação (L ha^-1^) e a quantidade de herbicida que deverá ser colocada em cada tanque, sabendo que a dose recomendada é de 5 litros ha^-1^?
+
+# Questão 8
+
+## Um produtor chamou você para ajudá-lo na calibração de seu pulverizador. O equipamento possui capacidade de tanque de 200 litros, com barra de 22 bicos, espaçados em 20 cm. Qual o volume de aplicação (L ha^-1^) que o produtor deverá utilizar? A vazão obtida no teste foi de 0,6 litros em 15 segundos, na distância de 33 m, e o herbicida utilizado possui dose recomendada de 4,3 litros ha^-1^.
+
+# Questão 9
+
+## Em uma operação de pulverização com volume de calda de 200 L ha^-1^, espaçamento entre pontas de pulverização de 50 cm e velocidade operacional de 5,5 km h^-1^, qual será a vazão na ponta dos bicos?
+
+# Questão 10
+
+## O professor de mecanização do IFPR - Campus Palmas precisa realizar o controle da lagarta-do-cartucho (*Spodoptera frugiperda*) na cultura do milho. Para isso, ele vai utilizar o inseticida de nome comercial **Decis 25 EC**, cuja classe é de contato e ingestão, do grupo químico dos piretroides. A bula indica uma dose do produto comercial de **200 mL ha^-1^** e volume de calda de **100 a 300 L ha^-1^**. Qual a vazão que deverá ser encontrada na ponta dos bicos se a aplicação for realizada a uma velocidade de **10 km h^-1^**?
+
+# Questão 11
+
+## Esse mesmo professor quer fazer a dessecação em uma área para implantação de pimenta Carolina Reaper (melhor condimento que existe). Para isso, ele vai utilizar um pulverizador costal. Antes de tudo, foi realizado um teste para saber qual o volume (L) gasto em 100 m^2^. Nesse teste, foi observado que, na máquina costal com capacidade de 20 L, ainda restavam 12 L. Com base nisso, responda:
+
+### Qual o volume de aplicação em litros por hectare?
+
+### A área está infestada com Maria-mole (*Senecio brasiliensis*) e, para a dessecação, será utilizado o produto comercial de nome Roundup WG ([Bula](https://www.adapar.pr.gov.br/sites/adapar/files/documento/2025-10/roundup_wg.pdf)). Qual a dose do produto comercial que deverá ser adicionada ao pulverizador? A dose recomendada é de 1 kg ha^-1^.
+
+### Quantos tanques serão necessários para cobrir uma área de 1250 m^2^?
+
+### Nessa área, qual a quantidade de produto comercial que será utilizada para a pulverização total?
+
+# Questão 12
+
+## Há registros, cada vez mais frequentes, a respeito de falhas no controle da cravorana (*Ambrosia artemisiifolia*). Ainda não há relato de resistência a herbicidas como o glifosato no Brasil (em outros países já há casos de resistência). Segundo uma pesquisa da CCGL ([Leia o estudo aqui](https://www.upherb.com.br/ebook/Boletim%20T%C3%A9cnico%2083%20(M.Bianchi,%202020).pdf)), foi possível obter controle superior a 90% com mistura de herbicidas.
+
+## Você, nobre aluno, foi presenteado com uma lavoura de 546 hectares com infestação de cravorana, com altura das plantas daninhas de 45 cm, e apenas você é o responsável por realizar o controle dessa área. Para isso, você conta com um pulverizador de arrasto com capacidade de 3000 L de calda; 24 metros de largura de barra; 48 bicos espaçados em 0,5 m; e vazão observada de 0,8 L min^-1^. Devido ao seu equipamento, você só pode operar em velocidade de até 8 km h^-1^, o que garante a qualidade da operação. Além disso, você não tem muito tempo: precisa controlar o mais rápido possível para dar sequência à operação de semeadura.
+
+### a) Com base no estudo, qual controle você escolheria? Descreva os fatores que levaram você a essa escolha.
+
+### b) Calcule o volume de aplicação (L ha^-1^) que você fará, bem como a quantidade de cada princípio ativo que irá por tanque.
+
+### c) Qual a quantidade de cada produto comercial que deverá ser comprada para toda a área?
+
+### d) Determine quantos tanques serão necessários para a área total.
+
+### e) Por fim, determine em quanto tempo a operação será finalizada se você tiver eficiência de 75%.
+<!-- 
+```{=typst}
+#v(0.4em)
+#destaque("Atenção", rgb("#D97706"))[Se for utilizada a capacidade de campo teórica, é sempre importante lembrar que ela não considera os tempos "perdidos", apenas o tempo gasto efetivamente na semeadura. Portanto, não é a mais adequada nesse caso, já que temos a capacidade de campo efetiva.]
+``` -->

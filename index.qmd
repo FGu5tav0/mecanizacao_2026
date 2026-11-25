@@ -161,6 +161,18 @@ format:
         <div class="material-tipo">PDF</div>
       </a>
 
+      <a class="material-card"
+         href="exer/exer04/exer_04.pdf"
+         download>
+
+        <div class="material-icon">🚜</div>
+        <div class="material-info">
+          <div class="material-title">Exercícios semeadura e pulverização</div>
+          <div class="material-desc">Documento em pdf</div>
+        </div>
+        <div class="material-tipo">PDF</div>
+      </a>
+
     </div>
 
   </div>
