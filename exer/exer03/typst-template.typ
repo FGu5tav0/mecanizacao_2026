@@ -1,5 +1,3 @@
-
-
 #let article(
   title: none,
   subtitle: none,
@@ -28,6 +26,14 @@
   toc_indent: 1.5em,
   doc,
 ) = {
+  let with-sans-fallback(f) = if f == "Inter" or f == ("Inter",) {
+    ("Inter", "Segoe UI", "Arial")
+  } else {
+    f
+  }
+  let active-font = with-sans-fallback(font)
+  let active-heading-font = with-sans-fallback(heading-family)
+
   set page(
     paper: paper,
     margin: margin,
@@ -36,17 +42,17 @@
   set par(justify: true)
   set text(lang: lang,
            region: region,
-           font: font,
+           font: active-font,
            size: fontsize)
   set heading(numbering: sectionnumbering)
   if title != none {
-    block(width: 100%, inset: (y: 1.2em))[
-      #set par(leading: 0.5em, justify: false)
-      #text(font: "Inter", weight: "bold", size: 26pt, fill: rgb("#0F766E"))[#title]
+    block(width: 100%, above: 0em, below: 0.9em)[
+      #set par(leading: 0.3em, justify: false)
+      #text(font: active-heading-font, weight: "bold", size: 18.5pt, fill: rgb("#0F766E"))[#title]
       #if subtitle != none {
-        parbreak()
-        v(0.3em)
-        text(font: "Inter", size: 13pt, fill: luma(110))[#subtitle]
+        linebreak()
+        v(0.18em)
+        text(font: active-heading-font, size: 10pt, fill: luma(110))[#subtitle]
       }
     ]
   }
@@ -68,7 +74,7 @@
   }
 
   if date != none {
-    align(left)[#block(inset: 1em)[
+    align(left)[#block(inset: (top: 0.1em, bottom: 0.35em))[
       #date
     ]]
   }

@@ -1,0 +1,312 @@
+---
+title: "Guia Prático: Cálculo de Pulverização Agrícola"
+subtitle: "Do dimensionamento de pontas ao preparo da calda no tanque"
+author: "GF"
+format:
+  closeread-html:
+    theme: cosmo
+    cr-style:
+      narrative-background-color-sidebar: "#1b4332"
+      narrative-text-color-sidebar: "#f8f9fa"
+      section-background-color: "#f4f6f4"
+      narrative-sidebar-width: "minmax(380px, 1fr)"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r}
+#| label: setup
+library(ggplot2)
+library(dplyr)
+```
+
+A precisão na aplicação de defensivos agrícolas evita desperdícios financeiros, deriva ambiental e falhas no controle de pragas ou doenças. Role a página para acompanhar o passo a passo matemático e visual da calibração.
+
+::::{.cr-section layout="sidebar-left"}
+
+## Etapa 1: Os Parâmetros de Campo
+
+Para calcular o volume de calda ($Q$), precisamos medir três variáveis fundamentais diretamente na barra do pulverizador e no deslocamento da máquina. @cr-esquema-barra
+
+1. **Espaçamento entre bicos ($E$):** Distância fixa entre uma ponta e outra na barra. No nosso exemplo, utilizaremos $0,50\text{ m}$ ($50\text{ cm}$). [@cr-esquema-barra]{pan-to="0%,15%" scale-by="1.25"}
+
+2. **Velocidade de trabalho ($V$):** Medida cronometrando o tempo para percorrer $50\text{ m}$ em terreno real de operação. Adotaremos $7,2\text{ km/h}$ (equivalente a $2,0\text{ m/s}$). [@cr-esquema-barra]{pan-to="0%,-15%" scale-by="1.25"}
+
+3. **Vazão da ponta ($q$):** Volume coletado em um copo calibrador durante exatos $60\text{ segundos}$ sob a pressão de trabalho ideal. Medimos $1,20\text{ L/min}$. @cr-esquema-barra
+
+:::{#cr-esquema-barra}
+```{r}
+#| fig-width: 7
+#| fig-height: 5
+#| dpi: 150
+
+bicos <- data.frame(
+  x = c(1, 2, 3, 4),
+  y = rep(4, 4),
+  label = paste0("Bico ", 1:4, "\n(q = 1,2 L/min)")
+)
+
+ggplot() +
+  # Barra de pulverização
+  geom_segment(
+    aes(x = 0.5, xend = 4.5, y = 4, yend = 4),
+    linewidth = 3,
+    color = "#2d3436"
+  ) +
+  # Leques de pulverização
+  geom_polygon(
+    aes(x = c(1, 0.55, 1.45), y = c(4, 1.5, 1.5)),
+    fill = "#52b788",
+    alpha = 0.35
+  ) +
+  geom_polygon(
+    aes(x = c(2, 1.55, 2.45), y = c(4, 1.5, 1.5)),
+    fill = "#52b788",
+    alpha = 0.35
+  ) +
+  geom_polygon(
+    aes(x = c(3, 2.55, 3.45), y = c(4, 1.5, 1.5)),
+    fill = "#52b788",
+    alpha = 0.35
+  ) +
+  geom_polygon(
+    aes(x = c(4, 3.55, 4.45), y = c(4, 1.5, 1.5)),
+    fill = "#52b788",
+    alpha = 0.35
+  ) +
+  # Pontas
+  geom_point(data = bicos, aes(x = x, y = y), size = 5, color = "#d90429") +
+  geom_text(
+    data = bicos,
+    aes(x = x, y = 4.45, label = label),
+    size = 3.5,
+    fontface = "bold"
+  ) +
+  # Cota de espaçamento E
+  geom_segment(
+    aes(x = 2, xend = 3, y = 3.2, yend = 3.2),
+    arrow = arrow(ends = "both", length = unit(0.2, "cm")),
+    color = "#1d3557",
+    linewidth = 1
+  ) +
+  annotate(
+    "label",
+    x = 2.5,
+    y = 3.2,
+    label = "Espaçamento (E) = 0,50 m",
+    fill = "white",
+    size = 3.5
+  ) +
+  # Vetor de Velocidade
+  geom_segment(
+    aes(x = 1.5, xend = 3.5, y = 0.7, yend = 0.7),
+    arrow = arrow(length = unit(0.3, "cm")),
+    color = "#e63946",
+    linewidth = 1.3
+  ) +
+  annotate(
+    "text",
+    x = 2.5,
+    y = 0.95,
+    label = "Deslocamento: Velocidade (V) = 7,2 km/h",
+    color = "#e63946",
+    fontface = "bold",
+    size = 4
+  ) +
+  # Solo
+  geom_hline(
+    yintercept = 1.5,
+    linetype = "dashed",
+    color = "#6c584c",
+    linewidth = 1
+  ) +
+  ylim(0.4, 5) +
+  xlim(0.3, 4.7) +
+  labs(
+    title = "Esquema Operacional da Barra de Pulverização",
+    subtitle = "Sobreposição dupla dos leques ao nível do alvo"
+  ) +
+  theme_void() +
+  theme(
+    plot.title = element_text(
+      face = "bold",
+      size = 14,
+      hjust = 0.5,
+      color = "#1b4332"
+    ),
+    plot.subtitle = element_text(size = 11, hjust = 0.5, color = "#495057"),
+    plot.background = element_rect(
+      fill = "white",
+      color = "#dee2e6",
+      linewidth = 1
+    )
+  )
+```
+:::
+
+## Etapa 2: A Equação do Volume de Calda ($Q$)
+
+Com os três dados coletados, aplicamos a equação universal da tecnologia de aplicação para descobrir quantos litros de calda estão sendo aplicados por hectare ($\text{L/ha}$). @cr-formula-calda
+
+O fator $600$ na fórmula serve exclusivamente para compatibilizar as unidades de tempo e área ($\text{minutos}$ para $\text{horas}$, $\text{metros}$ para $\text{hectares}$). [@cr-formula-calda]{highlight="cr-fator"}
+
+Substituindo nossos valores de campo: vazão de $1,20\text{ L/min}$, velocidade de $7,2\text{ km/h}$ e espaçamento de $0,50\text{ m}$. [@cr-formula-calda]{highlight="cr-substituicao"}
+
+O resultado final indica que o equipamento está aplicando exatamente $200\text{ L/ha}$. [@cr-formula-calda]{highlight="cr-resultado"}
+
+:::{#cr-formula-calda}
+**Equação Fundamental:**
+
+$$Q = \frac{q \times \mathbf{600}}{V \times E}$$
+
+[Fator de conversão de unidades: 600]{#cr-fator}
+
+:::{#cr-substituicao}
+$$Q = \frac{1,20 \times 600}{7,2 \times 0,50} = \frac{720}{3,6}$$
+:::
+
+[Volume de Calda ($Q$) = 200 L/ha]{#cr-resultado style="color: #1b4332; font-size: 1.3em; font-weight: bold;"}
+:::
+
+## Etapa 3: Impacto da Velocidade na Taxa de Aplicação
+
+Na prática, pequenas variações na marcha ou na rotação do motor alteram drasticamente a taxa de aplicação se o pulverizador não possuir controlador eletrônico de vazão. @cr-grafico-velocidade
+
+Observe a curva: se o operador reduzir a velocidade de $7,2\text{ km/h}$ para $5,0\text{ km/h}$ em trechos inclinados, o volume salta para $288\text{ L/ha}$ (superdosagem de $+44\%$). @cr-grafico-velocidade
+
+Por outro lado, acelerar para $10,0\text{ km/h}$ reduz o volume para $144\text{ L/ha}$, comprometendo a cobertura foliar e a eficácia do produto. @cr-grafico-velocidade
+
+:::{#cr-grafico-velocidade}
+```{r}
+#| fig-width: 7
+#| fig-height: 5
+#| dpi: 150
+
+df_vel <- data.frame(
+  velocidade = seq(4, 12, by = 0.2)
+) |>
+  mutate(volume_ha = (1.20 * 600) / (velocidade * 0.50))
+
+pontos_destaque <- data.frame(
+  velocidade = c(5.0, 7.2, 10.0),
+  volume_ha = c(288, 200, 144),
+  rotulo = c(
+    "5,0 km/h\n288 L/ha (Excesso)",
+    "7,2 km/h\n200 L/ha (Ideal)",
+    "10,0 km/h\n144 L/ha (Subdose)"
+  )
+)
+
+ggplot(df_vel, aes(x = velocidade, y = volume_ha)) +
+  geom_line(color = "#2d6a4f", linewidth = 1.5) +
+  geom_point(
+    data = pontos_destaque,
+    aes(x = velocidade, y = volume_ha),
+    color = "#d90429",
+    size = 4
+  ) +
+  geom_label(
+    data = pontos_destaque,
+    aes(x = velocidade, y = volume_ha, label = rotulo),
+    vjust = -0.4,
+    hjust = 0.4,
+    size = 3.3,
+    fontface = "bold",
+    fill = "#fff3cd"
+  ) +
+  ylim(100, 340) +
+  labs(
+    title = "Sensibilidade do Volume de Calda à Velocidade",
+    subtitle = "Mantendo vazão fixa em 1,20 L/min e espaçamento de 0,50 m",
+    x = "Velocidade de Deslocamento (km/h)",
+    y = "Volume de Calda (L/ha)"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    plot.title = element_text(face = "bold", color = "#1b4332"),
+    plot.background = element_rect(
+      fill = "white",
+      color = "#dee2e6",
+      linewidth = 1
+    ),
+    panel.grid.minor = element_blank()
+  )
+```
+:::
+
+## Etapa 4: Preparo da Calda no Tanque
+
+Agora que sabemos que o pulverizador aplica $200\text{ L/ha}$, precisamos preparar a mistura correta no tanque. @cr-calculo-tanque
+
+Considere um pulverizador com tanque de $2.000\text{ litros}$ e um herbicida comercial com dose recomendada na bula de $2,5\text{ L/ha}$. @cr-calculo-tanque
+
+Primeiro, dividimos a capacidade do tanque pelo volume de calda para achar o rendimento (autonomia) de cada tanque cheio: $2.000 \div 200 = \mathbf{10\text{ hectares}}$. @cr-calculo-tanque
+
+Por fim, multiplicamos a autonomia pela dose comercial: $10\text{ ha} \times 2,5\text{ L/ha} = \mathbf{25\text{ litros}}$ de produto comercial por tanque. @cr-calculo-tanque
+
+:::{#cr-calculo-tanque}
+```{r}
+#| fig-width: 7
+#| fig-height: 5
+#| dpi: 150
+
+tanque_df <- data.frame(
+  componente = c("Água Limpa (1.975 L)", "Produto Comercial (25 L)"),
+  litros = c(1975, 25),
+  percentual = c(98.75, 1.25)
+)
+
+ggplot(tanque_df, aes(x = "Tanque 2.000 L", y = litros, fill = componente)) +
+  geom_col(width = 0.45, color = "black") +
+  annotate(
+    "text",
+    x = 1,
+    y = 1000,
+    label = "Autonomia: 10 hectares / tanque\n(2.000 L ÷ 200 L/ha)\n\nÁgua: 1.975 Litros",
+    color = "white",
+    fontface = "bold",
+    size = 4.2
+  ) +
+  annotate(
+    "label",
+    x = 1,
+    y = 2060,
+    label = "Dose de Produto: 25 Litros (10 ha × 2,5 L/ha)",
+    fill = "#ffd166",
+    fontface = "bold",
+    size = 4
+  ) +
+  scale_fill_manual(
+    values = c(
+      "Água Limpa (1.975 L)" = "#0077b6",
+      "Produto Comercial (25 L)" = "#e63946"
+    )
+  ) +
+  ylim(0, 2250) +
+  labs(
+    title = "Composição Final da Calda no Tanque",
+    subtitle = "Capacidade total: 2.000 L | Taxa: 200 L/ha | Dose bula: 2,5 L/ha",
+    x = NULL,
+    y = "Volume (Litros)",
+    fill = "Insumo"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    legend.position = "bottom",
+    plot.title = element_text(face = "bold", color = "#1b4332"),
+    plot.background = element_rect(
+      fill = "white",
+      color = "#dee2e6",
+      linewidth = 1
+    )
+  )
+```
+:::
+
+::::
+
+## Resumo Operacional
+
+Antes de iniciar a operação em campo, verifique sempre a tabela de pressão recomendada pelo fabricante da ponta (ex.: leque plano ou cone vazio) para garantir que a vazão de $1,20\text{ L/min}$ não gere gotas excessivamente finas sujeitas à deriva.

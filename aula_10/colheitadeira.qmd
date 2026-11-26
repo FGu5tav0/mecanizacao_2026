@@ -1,0 +1,848 @@
+---
+title: "Mecanização agrícola:"
+subtitle: Colheitadeiras
+format: clean-revealjs
+institute: Instituto Federal do Paraná <br> Curso Superior em Engenharia Agronômica
+author:
+  - name: Gustavo Frosi
+    # orcid: 0000-0000-0000-0000
+    email: gustavofrosi@hotmail.com
+    # affiliations: UFRGS
+filters:
+  - timeline
+  # - move-abs-elems
+title-slide-attributes:
+  data-background-image: fundo.jpg
+  data-background-size: 40%
+  data-background-opacity: "0.9"
+  data-background-position: right 3% top 58%
+logo: logo.png
+image: true
+date: "11-26-2026"
+date-format: long
+lang: pt-BR
+css: stilo.css
+include-in-header: 
+  - text: |
+      <script>
+      document.addEventListener('contextmenu', event => event.preventDefault());
+      document.addEventListener('copy', event => event.preventDefault());
+      document.addEventListener('cut', event => event.preventDefault());
+      </script>
+---
+
+
+
+# Colheitadeiras
+<hr>
+
+## Colheita: a última operação
+<hr>
+
+[__Colheita__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- É a **última operação** realizada no campo no processo de produção agrícola;
+- Define a quantidade e a qualidade do que foi produzido ao longo do ciclo;
+- Erros de regulagem ou operação transformam o potencial produtivo em **perdas**.
+
+:::
+
+::: {.fragment}
+
+**Objetivo:** recolher a parte útil da cultura (grãos, frutos, fibras, raízes) com o máximo de eficiência e o mínimo de perdas e de danos.
+
+:::
+
+## Histórico
+<hr>
+
+::: {.incremental}
+
+- Na agricultura primitiva, toda a colheita era **manual**: baixa capacidade operacional, viável apenas em pequenas propriedades de subsistência;
+- Com o aumento da população e a redução da mão de obra no campo, a colheita passou a ser mecanizada;
+- A primeira colhedora de cereais foi construída em **Michigan (EUA), em 1836**, por Moore e Hascall;
+- Não teve sucesso em Michigan, mas foi usada com êxito na **Califórnia em 1854**;
+- Em **1880**, na Califórnia, iniciou-se a produção em escala comercial.
+
+:::
+
+::: {.notes}
+
+Fonte: Balastreire (2004), cap. 8.
+
+:::
+
+## Colheita manual vs. mecanizada
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+[__Manual__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Baixo rendimento operacional;
+- Alta demanda de mão de obra;
+- Colheita lenta: maior exposição ao clima;
+
+:::
+
+:::
+
+::: {.column}
+
+[__Mecanizada__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Alta capacidade de campo (ha h^-1^);
+- Colheita concentrada no momento ideal;
+- Exige regulagem, manutenção e operador treinado;
+
+:::
+
+:::
+
+:::
+
+## Classificação das colheitadeiras de grãos
+<hr>
+
+Quanto ao acoplamento e à fonte de potência:
+
+::: {.incremental}
+
+- **Combinada (automotriz):** realiza todas as operações e é autopropelida;
+- **Montada:** acoplada ao trator agrícola, sendo totalmente suportada por ele;
+- **De arrasto:** possui motor auxiliar próprio ou é acionada pela TDP do trator, sendo tracionada pela barra de tração.
+
+:::
+
+
+## Classificação das colheitadeiras de grãos
+<hr>
+
+Colheitadeira mais comum
+
+![](imagens/colheitadeira.png){fig-align="center"}
+
+
+
+## Principais etapas
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+::: {.incremental}
+
+1. Corte;
+2. Alimentação;
+3. Trilha;
+4. Separação;
+5. Limpeza;
+6. Armazenamento e descarga.
+
+:::
+
+:::
+
+::: {.column}
+
+![](imagens/fluxo.png){fig-align="center"}
+
+:::
+
+:::
+
+::: {.notes}
+
+Mostrar o caminho do material: plataforma → esteira alimentadora → cilindro/côncavo → separação → limpeza → elevador → graneleiro.
+
+:::
+
+# Plataformas de corte
+<hr>
+
+## Plataforma de corte
+<hr>
+
+Elementos principais:
+
+::: {.incremental}
+
+- Separadores;
+- Molinete;
+- Barra de corte;
+- Condutor helicoidal (caracol).
+
+:::
+
+
+::: {.notes}
+
+Figura 8.2 do livro: plataforma de corte de uma combinada para cereais (1. molinete, 2. barra de corte, 3. transmissão).
+
+:::
+
+## Plataforma de corte
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/colheitadeira_plataforma.jpg){fig-align="center" width="600px"}
+
+![](imagens/plataforma_soja.webp){fig-align="center" width="700px"}
+
+:::
+
+
+## Separadores e molinete
+<hr>
+
+[__Separadores__]{.fg style="--col: #e64173"}
+
+Ficam nas extremidades laterais e **separam a faixa a ser cortada**. São importantes em culturas acamadas, entrelaçadas ou com muitas ervas daninhas.
+
+::: {.fragment}
+
+[__Molinete__]{.fg style="--col: #e64173"}
+
+Orienta as plantas em direção à barra de corte e as empurra, logo após o corte, para a região de ação do caracol.
+
+::: {.incremental}
+
+- Possui 3 ou 4 flanges com 6 barras horizontais providas de dentes de mola;
+- O **ângulo dos dentes** é ajustável por meio de um came excêntrico (seguidor).
+
+:::
+
+:::
+
+## Molinete
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/plataforma_soja2.webp){fig-align="center"}
+
+![](imagens/molinete2.jpg){fig-align="center"}
+
+:::
+
+## Barra de corte
+<hr>
+
+Constituída por: faca, guardas, placas de apoio, placas de desgaste, grampos e barra-guia.
+
+::: {.incremental}
+
+- **Faca:** seções triangulares (cantos de 60º) rebitadas na barra; movimento alternativo recebido da biela;
+- **Guardas:** peças de aço fundido maleável que separam e guiam os caules;
+- **Placas de apoio:** a seção da faca corta por **cisalhamento**, como uma tesoura;
+- **Placas de desgaste:** mantêm as seções em contato com a placa de apoio;
+- **Grampos:** mantêm a faca na ranhura.
+
+:::
+
+## Barra de corte
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/sera_soja.jpeg){fig-align="center"}
+
+![](imagens/serras_corte.jpeg){fig-align="center"}
+
+:::
+
+::: {.fragment}
+
+**Seções cegas podem aumentar em até 35% o esforço para tracionar a faca**, além de prejudicar a qualidade do corte.
+
+:::
+
+## Condutor helicoidal (caracol)
+<hr>
+
+Cilindro com a largura da barra de corte, dividido em três seções:
+
+::: {.incremental}
+
+- Duas seções laterais com **flanges helicoidais**, que conduzem o material ao centro;
+- Uma seção central com **dedos retráteis** regulável, que controla o fluxo de material para a máquina.
+
+:::
+
+::: {.fragment}
+
+Em seguida, o material é elevado até o mecanismo de trilha pelo **alimentador** (esteira com correntes e taliscas transversais).
+
+:::
+
+## Tipos de plataforma para grãos
+<hr>
+
+| Tipo | Característica | Vantagem principal |
+|:---|:---|:---|
+| Com caracol | Plataforma tradicional com condutor helicoidal | Simples e robusta |
+| Com esteiras (*draper*) | Esteiras laterais conduzem o material ao centro | Grandes larguras; fluxo mais suave |
+| Flexível | Barra de corte que acompanha o relevo | Corte rente ao solo (ex.: soja) |
+| Com indução de ar | Fluxo de ar auxilia o direcionamento das plantas | Menor impacto mecânico sobre as plantas |
+
+## Plataforma com caracol
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/caracol.jpg){fig-align="center" width="300px"}
+
+![](imagens/caracol2.jpg){fig-align="center"}
+
+:::
+
+::: {.fragment}
+
+Modelo tradicional: o material cortado é levado ao centro pelo caracol e entregue à esteira alimentadora.
+
+:::
+
+## Plataforma com esteiras (*draper*)
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/draper.jpg){fig-align="center"}
+
+![](imagens/draper2.jpeg){fig-align="center"}
+
+:::
+
+::: {.fragment}
+
+Esteiras (lonas) laterais transportam o material cortado até uma esteira central, que o entrega ao alimentador. Permitem **plataformas mais largas** e maior capacidade operacional.
+
+:::
+
+## Plataforma flexível
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/flexivel.jpg){fig-align="center"}
+
+![](imagens/flexivel_2.webp){fig-align="center"}
+
+:::
+
+::: {.fragment}
+
+A barra de corte "flutua" e acompanha as ondulações do terreno. É especialmente importante em culturas com **vagens inseridas próximas ao solo**, como a soja.
+
+:::
+
+## Plataforma de milho
+<hr>
+
+A plataforma para milho é totalmente diferente da usada para os demais cereais: **colhe-se a espiga, não a planta inteira**.
+
+::: {.incremental}
+
+- Separadores individuais para cada linha;
+- Correntes coletoras com dentes (de cada lado da linha), que empurram as espigas para dentro da máquina;
+- Dois **rolos espigadores** por linha, girando em sentidos contrários;
+- Condutor helicoidal **sem dedos retráteis** na parte posterior.
+
+:::
+
+## Plataforma de milho
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/plataforma_milho.jpg){fig-align="center"}
+
+![](imagens/rolos.png){fig-align="center"}
+
+:::
+
+::: {.notes}
+
+Figura 8.3 do livro: plataforma de corte para milho (A: combinada; B: montada).
+
+:::
+
+## Plataforma de milho: como funciona
+<hr>
+
+::: {.incremental}
+
+1. A planta entra entre os separadores, na linha de plantio;
+2. Os rolos espigadores **puxam o colmo para baixo**;
+3. As espigas, que não passam entre os rolos, são destacadas;
+4. As correntes coletoras levam as espigas ao caracol;
+5. O caracol conduz as espigas até a esteira alimentadora.
+
+:::
+
+::: {.fragment}
+
+A **distância entre rolos e chapas** deve ser regulada conforme o diâmetro das espigas, evitando danos aos grãos.
+
+:::
+
+# Sistemas de trilha
+<hr>
+
+## Sistemas de trilha
+<hr>
+
+A trilha **debulha** o material: separa os grãos das vagens, espigas ou panículas.
+
+::: {.fragment}
+
+Os sistemas podem ser:
+
+::: {.incremental}
+
+- **Tangencial (convencional):** o material passa entre o cilindro e o côncavo e segue para o saca-palhas;
+- **Axial:** o material gira em espiral ao redor de um rotor longitudinal;
+- **Híbrido:** cilindro tangencial seguido de rotor(es) de separação.
+
+:::
+
+:::
+
+## Cilindro de barras e côncavo
+<hr>
+
+É o mais utilizado nas culturas de soja, trigo, milho etc.
+
+::: {.incremental}
+
+- Cilindro com 5 ou 6 flanges sobre as quais são rebitadas **barras estriadas** de aço;
+- O côncavo é feito de barras lisas, dispostas no sentido do comprimento do cilindro;
+- Os grãos debulhados atravessam o côncavo e caem sobre a bandeja de separação.
+
+:::
+
+## Cilindro de barras e côncavo
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/cilindro2.png){fig-align="center"}
+
+![](imagens/cilindro.png){fig-align="center"}
+
+
+:::
+
+
+## Sistema de trilha axial
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+::: {.incremental}
+
+- Dentes (ou barras) dispostos helicoidalmente sobre o rotor, montado **axialmente**;
+- O côncavo é uma chapa perfurada que **envolve todo o rotor**;
+- O material percorre trajetória em espiral: mais tempo de trilha e de separação.
+
+:::
+
+:::
+
+::: {.column}
+
+![](imagens/rotor.png){fig-align="center"}
+
+:::
+
+:::
+
+::: {.fragment}
+
+Dispensa o saca-palhas convencional, pois a separação ocorre no próprio rotor.
+
+:::
+
+## Rotação e folga do cilindro
+<hr>
+
+Regra geral: **umidade alta** → folgas menores e rotações maiores. A regulagem deve ser revista ao longo do dia.
+
+::: {style="font-size:26px"}
+
+| Cultura | Velocidade periférica (m s^-1^) | Folga média (mm) |
+|:---|:---:|:---:|
+| Soja | 15,0–20,0 | 9,5–19,0 |
+| Milho | 12,5–20,0 | 22,2–28,6 |
+| Trigo | 25,0–30,0 | 4,8–12,7 |
+| Arroz | 22,5–27,5 | 4,8–9,5 |
+| Feijão | 7,5–15,0 | 7,9–19,0 |
+
+:::
+
+::: {style="font-size:20px"}
+
+Fonte: Balastreire (2004), Tabela 8.1.
+
+:::
+
+# Separação e limpeza
+<hr>
+
+## Saca-palhas
+<hr>
+
+Após a trilha, resulta uma mistura de palha, grãos debulhados, palha triturada e grãos não debulhados.
+
+::: {.incremental}
+
+- A separação ocorre em três locais: **grelha do côncavo**, grelha sob o batedor e **saca-palhas**;
+- O saca-palhas tem de 3 a 5 seções com laterais em dente de serra e fundo em "escamas";
+- Movimento oscilante (árvores de manivelas): **curso de ~10 cm** e rotação ao redor de **200 rpm**;
+- Rotações maiores aumentam as perdas; rotações menores reduzem a alimentação e também aumentam perdas.
+
+:::
+
+::: {.notes}
+
+O batedor, localizado atrás do cilindro, retira a palha eventualmente retida no cilindro trilhador.
+
+:::
+
+## Saca-palhas
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/saca_palha.jpg){fig-align="center"}
+
+![](imagens/saca_palha2.jpg){fig-align="center"}
+
+:::
+
+
+::: {.fragment}
+
+Se, a colheitadeira tiver rotor não tera saca palhas
+
+:::
+
+## Saca-palhas
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/partes.png){fig-align="center"}
+
+![](imagens/com_rotor.jpg){fig-align="center"}
+
+:::
+
+
+
+## Peneiras de limpeza
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+[__Peneira superior__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Recebe o material das bandejas e do saca-palhas;
+- Seções dentadas e sobrepostas, que giram em eixos (regulagem da abertura);
+- 250 a 325 ciclos min^-1^;
+- Área de ~127 cm^2^ por cm de largura do cilindro.
+
+:::
+
+:::
+
+::: {.column}
+
+[__Peneira inferior__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Separa os grãos dos pequenos resíduos;
+- Construção semelhante, com aberturas **menores**;
+- Mesma frequência de oscilação;
+- Área de ~102 cm^2^ por cm de largura do cilindro.
+
+:::
+
+:::
+
+:::
+
+## Peneiras
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/peneiras.jpg){fig-align="center"}
+
+![](imagens/peneiras.png){fig-align="center"}
+
+:::
+
+## Peneiras
+<hr>
+
+Em terrenos inclinados, os grãos tendem a se acumular em um lado das peneiras, o que sobrecarrega o sistema e aumenta as perdas. O sistema **autonivelante** compensa a inclinação do terreno, mantendo a distribuição uniforme do material.
+
+![](imagens/peneiras_niveladas.png){fig-align="center"}
+
+## Ventilador de limpeza
+<hr>
+
+O ventilador gera a corrente de ar que remove a palha e as impurezas leves (**separação aerodinâmica**), baseada na diferença da **velocidade de suspensão** dos materiais.
+
+::: {.fragment}
+
+Ar em excesso → grãos são arremessados para fora; ar insuficiente → mais impurezas e dificuldade de separação.
+
+:::
+
+## Retrilha
+<hr>
+
+O material **não trilhado** (vagens, espigas ou panículas) cai pela extensão da peneira superior ou pela peneira inferior.
+
+::: {.incremental}
+
+- Um condutor helicoidal leva o material ao **elevador de retrilha**;
+- O elevador o devolve ao cilindro trilhador;
+- Retrilha excessiva indica problema de regulagem (peneira, ventilador ou trilha).
+
+:::
+
+
+
+## Picador e espalhador de palha
+<hr>
+
+Na saída do saca-palhas, as máquinas modernas dispõem de **picador de palha** (facas rotativas), que pica e distribui a palha sobre o terreno colhido.
+
+::: {.incremental}
+
+- Evita a concentração de palha em montes, que causaria **embuchamento** das máquinas seguintes;
+- É essencial no **sistema de semeadura direta** (cobertura uniforme do solo);
+- A distribuição deve cobrir toda a largura de corte da plataforma.
+
+:::
+
+## Elevador, graneleiro e descarga
+<hr>
+
+::: {.incremental}
+
+- Os grãos limpos caem num condutor helicoidal horizontal na peneira inferior;
+- Um **elevador de grãos limpos** os leva ao **graneleiro** (depósito), na parte superior da máquina;
+- A descarga é feita pelo **cano de descarga**, com condutor helicoidal, geralmente enquanto a máquina continua colhendo.
+
+:::
+
+
+
+## Ciclo completo de funcionamento
+<hr>
+
+
+<iframe 
+  src="https://www.youtube.com/embed/joKvR3HCADw" 
+  width="100%" 
+  height="600px" 
+  frameborder="0" 
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+  allowfullscreen>
+</iframe>
+
+# Perdas na colheita
+<hr>
+
+## Estudo de caso – Monitoramento de perdas na colheita da soja
+<hr>
+
+[__Estudo e região utilizada__]{.fg style="--col: #e64173"}
+
+::: {style="font-size:24px" .incremental}
+
+- **Programa MIC-Soja** (Monitoramento Integrado da Colheita da Soja), safra 2022/2023 – ação conjunta do **IDR-Paraná (IAPAR-EMATER)** e da **Embrapa Soja**, iniciada na safra 2018/2019;
+- **Região:** estado do **Paraná**, abrangendo as macrorregiões de atuação do IDR-Paraná (Oeste, Noroeste, Norte, Centro-Sul e Sudoeste);
+- **Amostragem:** **386 talhões** avaliados em propriedades rurais paranaenses, com três subamostras por talhão;
+- **Metodologia:** **Copo Medidor da Embrapa (CME)** – armação de corda de 2,0 m² (4,0 m × 0,5 m) posicionada após a passagem da colhedora; leitura direta da perda em sacas de 60 kg ha⁻¹;
+- **Tolerável:** 1 saca ha⁻¹; valores superiores são tratados como desperdício.
+
+:::
+
+::: {style="font-size:20px" .fragment}
+
+Fonte: Delalibera, Possamai e Silveira (2024) – Informe Técnico nº 2, IDR-Paraná.
+
+:::
+
+## Estudo de caso – Monitoramento de perdas na colheita da soja
+<hr>
+
+Diagrama de caixa de médias e desvios para as comparações das perdas de acordo com as  classes de idade das máquinas
+
+![](imagens/por_idade.png){fig-align="center"}
+
+## Estudo de caso – Monitoramento de perdas na colheita da soja
+<hr>
+
+![](imagens/teste_perda.png){fig-align="center"}
+
+
+
+
+## Estudo de caso – Monitoramento de perdas na colheita da soja
+<hr>
+
+::: {style="font-size:26px" .incremental}
+
+- Perda média estadual de 1,28 sc/ha (0,28 acima do tolerável = 16,8 kg ha desperdiçados);
+  - Equivalente a 1,9% da produtividade (~7,4 milhões de sacas perdidas no Paraná);
+- 48% das áreas ficaram dentro do limite tolerável (<= 1 sc/ha);
+- Perdas na plataforma respondem por até 75-85% do total;
+- Treinamento do operador reduz significativamente as perdas;
+  - 1,06 sc/ha (treinado) vs 1,40 sc/ha (sem treinamento);
+
+
+:::
+
+## Onde ocorrem as perdas?
+<hr>
+
+![](imagens/perdas_locais.png){fig-align="center"}
+
+::: {.fragment}
+
+| Local | Tipo de perda |
+|:---|:---|
+| Plataforma de corte | Corte e alimentação |
+| Cilindro trilhador | Trilha (grãos não debulhados) |
+| Saca-palhas | Separação |
+| Peneiras superior e inferior | Limpeza |
+
+:::
+
+## Fatores que afetam as perdas
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+[__Relacionados à cultura__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Variedade (acamamento, deiscência, inserção de vagens);
+- População de plantas;
+- Plantas daninhas;
+- Umidade dos grãos;
+- Preparo e nivelamento do solo.
+
+:::
+
+:::
+
+::: {.column}
+
+[__Relacionados à máquina__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Velocidade de deslocamento;
+- Velocidade e posição do molinete;
+- Estado da barra de corte;
+- Regulagem de cilindro, côncavo, peneiras e ventilador;
+- Habilidade do operador.
+
+:::
+
+:::
+
+:::
+
+## Umidade dos grãos
+<hr>
+
+::: {.incremental}
+
+- **Umidade muito alta:** aumenta a quebra de grãos e reduz a qualidade;
+- **Umidade muito baixa:** aumenta a deiscência das vagens e a debulha na plataforma;
+- Como a umidade varia ao longo do dia, as regulagens devem ser revistas durante a jornada.
+
+:::
+
+::: {.fragment}
+
+Faixas ideais para soja: grãos com 10–15% de umidade (Tabela 8.3 do livro).
+
+:::
+
+## Avaliação das perdas
+<hr>
+
+::: {style="font-size:27px" .incremental}
+
+- Faça inicialmente a **avaliação das perdas naturais** (antes de passar a colhedora): demarque uma área de comprimento igual à largura de corte e largura mínima de 1 m e colete vagens e grãos no chão;
+- Para as **perdas na plataforma**, pare a colhedora em operação normal e dê marcha a ré (no máximo o comprimento da máquina); demarque a mesma área e colete os grãos soltos e as vagens;
+- Para as perdas de **trilha, separação e limpeza**, colete o material na traseira da máquina (de preferência com cortinas separadas para saca-palhas e peneiras);
+- Realize **no mínimo 5 repetições** (preferencialmente 7);
+- Pese os grãos e converta em kg ha^-1^ ou porcentagem.
+
+:::
+
+## Exemplo: cálculo de perdas
+<hr>
+
+Soja com produtividade de 3600 kg ha^-1^. Em 9 m^2^, foram coletados 90 g de grãos após a passagem da máquina e 22,5 g de perdas naturais (antes da colhedora).
+
+::: {.fragment}
+
+$$
+P_{total} = \frac{90}{9} \times 10 = 100~kg~ha^{-1}
+$$
+
+:::
+
+::: {.fragment}
+
+$$
+P_{natural} = \frac{22,5}{9} \times 10 = 25~kg~ha^{-1}
+$$
+
+:::
+
+::: {.fragment}
+
+$$
+P_{máquina} = 100 - 25 = 75~kg~ha^{-1} = 1,25~sacas~ha^{-1}
+$$
+
+$$
+P_{\%} = \frac{75}{3600}\times 100 = 2,1\%
+$$
+
+:::
+
+# Fim!
+<hr>

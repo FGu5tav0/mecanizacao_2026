@@ -1,0 +1,1062 @@
+---
+title: "Mecanização agrícola:"
+subtitle: Máquinas de colheita – Colheitadeiras
+format: clean-revealjs
+institute: Instituto Federal do Paraná <br> Curso Superior em Engenharia Agronômica
+author:
+  - name: Gustavo Frosi
+    # orcid: 0000-0000-0000-0000
+    email: gustavofrosi@hotmail.com
+    # affiliations: UFRGS
+filters:
+  - timeline
+  # - move-abs-elems
+title-slide-attributes:
+  data-background-image: fundo.jpg
+  data-background-size: 40%
+  data-background-opacity: "0.9"
+  data-background-position: right 3% top 58%
+logo: logo.png
+image: true
+date: "11-26-2026"
+date-format: long
+lang: pt-BR
+css: stilo.css
+include-in-header: 
+  - text: |
+      <script>
+      document.addEventListener('contextmenu', event => event.preventDefault());
+      document.addEventListener('copy', event => event.preventDefault());
+      document.addEventListener('cut', event => event.preventDefault());
+      </script>
+---
+
+# Máquinas de colheita de grãos e sementes
+<hr>
+
+## Máquinas de colheita de grãos e sementes
+<hr>
+
+[__Objetivo__]{.fg style="--col: #e64173"}
+
+::: {.fragment}
+
+Realizar a colheita da cultura de forma eficiente, com o menor custo possível e com mínima perda de produtividade.
+
+:::
+
+::: {.fragment}
+
+Uma colheita mal conduzida pode comprometer todo o trabalho realizado desde o plantio.
+
+:::
+
+## Máquinas de colheita de grãos e sementes
+<hr>
+
+::: {.incremental}
+
+- Devem ser seguras quanto ao uso;
+- Ter construção robusta (materiais resistentes e duráveis);
+- Evitar: deterioração, deformação e corrosão;
+- Apresentar ajustes e regulagens que permitam adaptar a máquina a diferentes culturas e condições de campo.
+
+:::
+
+## Momento da colheita
+<hr>
+
+A colheita deve ser realizada no momento de máximo acúmulo de produtividade e qualidade.
+
+::: {.fragment}
+
+O teor de umidade dos grãos é o principal indicador:
+
+::: {.incremental}
+
+- Umidade muito alta: grãos difíceis de trilhar e alto consumo de energia;
+- Umidade muito baixa: grãos quebradiços e perdas por trilha excessiva;
+- Janela ideal de umidade para a maioria dos grãos: entre 14% e 16%.
+
+:::
+
+:::
+
+## Máquinas de colheita de grãos e sementes
+<hr>
+
+[__No Brasil__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Colheitadeiras autopropelidas são as máquinas de colheita mais numerosas e responsáveis pela maior área colhida;
+- A soja, o milho, o trigo, o arroz, o feijão e o algodão em grãos são as principais culturas colhidas mecanicamente;
+- Em culturas especiais, utilizam-se máquinas dedicadas: colhedoras de cana-de-açúcar, colhedoras de café, colhedoras forrageiras e plataformas de algodão.
+
+:::
+
+## Operações realizadas por uma colheitadeira
+<hr>
+
+::: {.incremental}
+
+1. Corte e apanha da cultura;
+2. Alimentação do material cortado;
+3. Trilha (desprendimento dos grãos);
+4. Separação (grãos vs. material vegetal);
+5. Limpeza (remoção de impurezas);
+6. Transporte dos grãos limpos ao tanque;
+7. Descarga dos grãos;
+8. Manejo e distribuição dos resíduos da cultura.
+
+:::
+
+## Operações realizadas por uma colheitadeira
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/operacoes_colheita.png){fig-align="center"}
+
+![](imagens/fluxo_colheitadeira.png){fig-align="center"}
+
+:::
+
+## Máquinas de colheita de grãos e sementes
+<hr>
+
+[__Classificação quanto à fonte de potência e locomoção__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- **Autopropelidas:** deslocam-se por propulsão própria, com motor exclusivo;
+- **Tracionadas (arrastadas):** recebem tração do trator e, via TDP, potência para os mecanismos;
+- **Montadas:** acopladas aos três pontos do trator, geralmente com motor auxiliar para acionamento interno.
+
+:::
+
+## Máquinas de colheita de grãos e sementes
+<hr>
+
+[__Classificação quanto ao tipo de colheita__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Colheita direta: a cultura é cortada e trilhada em uma única operação;
+- Colheita em duas operações: a cultura é cortada e enfardada ou picada, e posteriormente trilhada (menos frequente).
+
+:::
+
+::: {.fragment}
+
+**No Brasil, a colheita direta com colheitadeiras autopropelidas é praticamente hegemônica.**
+
+:::
+
+# Colheitadeiras autopropelidas
+<hr>
+
+## Colheitadeiras autopropelidas
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+::: {.incremental}
+
+- Motor de potência elevada (300 a 600+ cv) localizado na parte traseira;
+- Cabine de comando ergonômica, com boa visibilidade;
+- Grande variedade de plataformas de corte;
+- Sistemas hidráulicos e eletrônicos avançados de monitoramento.
+
+:::
+
+:::
+
+::: {.column}
+
+![](imagens/colheitadeira_geral.jpg){fig-align="center"}
+
+:::
+
+:::
+
+## Colheitadeiras autopropelidas
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/colheitadeira1.jpg){fig-align="center"}
+
+![](imagens/colheitadeira2.jpg){fig-align="center"}
+
+:::
+
+# Constituição dos sistemas da colheitadeira
+<hr>
+
+## Constituição dos sistemas da colheitadeira
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+::: {.incremental}
+
+- Plataforma de corte;
+- Mecanismo de alimentação;
+- Sistema de trilha (cilindro e concavo);
+- Sistema de separação;
+- Sistema de limpeza.
+
+:::
+
+:::
+
+::: {.column}
+
+::: {.incremental}
+
+- Elevador de grãos e tanque;
+- Sistema de descarga;
+- Sistema de manejo de resíduos;
+- Sistema de propulsão e transmissão;
+- Sistemas hidráulico, elétrico e eletrônico.
+
+:::
+
+:::
+
+:::
+
+## Plataforma de corte
+<hr>
+
+[__Função__]{.fg style="--col: #e64173"}
+
+::: {.fragment}
+
+Apoiar, cortar e direcionar a cultura para o mecanismo de alimentação da colheitadeira.
+
+:::
+
+::: {.fragment}
+
+É a parte da máquina que define a largura de corte e, em grande parte, a capacidade operacional.
+
+:::
+
+## Plataforma de corte – tipos
+<hr>
+
+::: {.incremental}
+
+- **Plataforma de grãos (soja, trigo, arroz, feijão):** plataforma convencional com faca e molinete (reel);
+- **Plataforma draper:** com esteiras de alimentação laterais;
+- **Plataforma de milho:** com carretéis estriados (snouts) que conduzem as espigas;
+- **Plataforma flexível (flex):** acompanha o relevo do solo em soja e feijão.
+
+:::
+
+## Plataforma de grãos
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/plataforma_graos.jpg){fig-align="center"}
+
+![](imagens/plataforma_graos2.jpg){fig-align="center"}
+
+:::
+
+## Plataforma de grãos – componentes
+<hr>
+
+::: {.incremental}
+
+- Faca de corte (segmentada ou lisa);
+- Aparador (reel), responsável por pressionar a cultura contra a faca;
+- Rolo comprimidor;
+- Rolo molinete (reel) com dedos ajustáveis em altura e avanço;
+- Transportadores de corrente com barras (slats) que conduzem o material ao centro;
+- Regulagem de altura de corte (manual ou hidráulica).
+
+:::
+
+## Plataforma de grãos – rolo molinete
+<hr>
+
+::: {.fragment}
+
+O rolo molinete deve ser ajustado de modo que os dedos penetrem levemente na cultura, sem bater excessivamente no solo.
+
+:::
+
+::: {.fragment}
+
+Ajustes do rolo molinete:
+
+::: {.incremental}
+
+- Altura em relação às facas;
+- Velocidade de rotação (avanço em relação ao deslocamento da máquina);
+- Posição horizontal (mais à frente ou mais atrás).
+
+:::
+
+:::
+
+## Plataforma de grãos – velocidade do molinete
+<hr>
+
+::: {.fragment}
+
+A velocidade periférica do molinete deve ser maior que a velocidade de avanço da máquina, para que os dedos "joguem" a cultura para trás.
+
+:::
+
+::: {.fragment}
+
+Recomendações usuais:
+
+::: {.incremental}
+
+- Cereais em pé: 1,25 a 1,50 × a velocidade de avanço;
+- Culturas caídas ou emaranhadas: até 1,75 × a velocidade de avanço;
+- Velocidade excessiva: grãos debulhados ainda na plataforma e perdas.
+
+:::
+
+:::
+
+## Plataforma draper
+<hr>
+
+::: {.fragment}
+
+Plataformas com esteiras de borracha que conduzem a cultura lateralmente até o centro da máquina.
+
+:::
+
+::: {.fragment .incremental}
+
+- Melhor alimentação de culturas caídas ou de porte alto (cana-de-aveia, sorgo);
+- Menor perda por debulhamento na plataforma;
+- Permitem cabeçotes mais largos com alimentação mais uniforme.
+
+:::
+
+## Plataforma de milho
+<hr>
+
+::: {.fragment}
+
+Plataforma específica, com "carretéis" estriados (snouts) que separam as fileiras e conduzem as espigas até os mecanismos de debulhamento.
+
+:::
+
+::: {.fragment}
+
+::: {layout-nrow=1}
+
+![](imagens/plataforma_milho.jpg){fig-align="center"}
+
+![](imagens/plataforma_milho2.jpg){fig-align="center"}
+
+:::
+
+:::
+
+## Plataforma de milho – componentes
+<hr>
+
+::: {.incremental}
+
+- Conjunto de debulhadores (stripper rolls) que desprendem as espigas das plantas;
+- Carretéis de alimentação com correntes e dentes;
+- Altura de corte ajustada para não apanhar terra e pedras;
+- Recomendada em fileiras com espaçamento compatível com o passo dos carretéis.
+
+:::
+
+## Mecanismo de alimentação
+<hr>
+
+[__Função__]{.fg style="--col: #e64173"}
+
+::: {.fragment}
+
+Conduzir o material cortado pela plataforma até o cilindro de trilha de forma contínua e uniforme.
+
+:::
+
+::: {.fragment}
+
+Sistema "snake" (serpente): par de correntes com barras transversais (gancheiras) que comprimem e empurram o feixe de cultura para a trilha.
+
+:::
+
+## Mecanismo de alimentação
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/snake.jpg){fig-align="center"}
+
+![](imagens/alimentacao.jpg){fig-align="center"}
+
+:::
+
+## Sistema de trilha
+<hr>
+
+[__Função__]{.fg style="--col: #e64173"}
+
+::: {.fragment}
+
+Desprender os grãos das espigas, vagens ou panículas, por meio de ação mecânica (atrito, impacto e esfregaço).
+
+:::
+
+::: {.fragment}
+
+É formado pelo cilindro de trilha (rotor ou tambor) e pelo concavo.
+
+:::
+
+## Cilindro de trilha
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+::: {.fragment .incremental}
+
+- **Tambor (cylinder):** elemento rotativo com barras ou raspadores, com pegadores;
+- **Rotor:** elemento axial de maior diâmetro, mais comum em máquinas modernas;
+- Rotação elevada (500 a 1.200 rpm, conforme cultura).
+
+:::
+
+:::
+
+::: {.column}
+
+::: {.fragment}
+
+![](imagens/cilindro_trilha.jpg){fig-align="center"}
+
+:::
+
+:::
+
+:::
+
+## Concavo
+<hr>
+
+::: {.fragment}
+
+Elemento estacionário envolvente do cilindro, perfurado, por onde os grãos se separam do resto da planta.
+
+:::
+
+::: {.fragment}
+
+::: {layout-nrow=1}
+
+![](imagens/concavo.jpg){fig-align="center"}
+
+![](imagens/concavo2.jpg){fig-align="center"}
+
+:::
+
+:::
+
+## Princípio da trilha
+<hr>
+
+::: {.incremental}
+
+- Grãos maduros e bem secos se desprendem com menor intensidade de trilha;
+- Grãos úmidos exigem maior ação de trilha (maior rotação ou menor folga);
+- Trilha excessiva: grãos quebrados e danificados;
+- Trilha insuficiente: grãos não trilhados indo para os resíduos.
+
+:::
+
+::: {.fragment}
+
+A regulagem adequada é sempre o ponto de equilíbrio entre perda por grãos não trilhados e perda por grãos quebrados.
+
+:::
+
+## Sistema de separação
+<hr>
+
+[__Função__]{.fg style="--col: #e64173"}
+
+::: {.fragment}
+
+Separar os grãos que ainda estão misturados à palha e ao resto da planta, após a trilha.
+
+:::
+
+::: {.fragment}
+
+Mecanismos: estrigadeiras/coleiros (separation grates), walkers (em máquinas de tambor) e rotor com helicóides de separação (em máquinas com rotor).
+
+:::
+
+## Sistema de separação – retornos
+<hr>
+
+::: {.fragment}
+
+O material que ainda contém grãos é conduzido ao sistema de retornos (returns) e recirculado ao cilindro de trilha para nova passagem.
+
+:::
+
+::: {.fragment}
+
+::: {layout-nrow=1}
+
+![](imagens/separacao.jpg){fig-align="center"}
+
+![](imagens/retornos.jpg){fig-align="center"}
+
+:::
+
+:::
+
+## Sistema de limpeza
+<hr>
+
+[__Função__]{.fg style="--col: #e64173"}
+
+::: {.fragment}
+
+Limpar os grãos, removendo palha picada, folhas, pedaços de espiga, poeira e demais impurezas leves.
+
+:::
+
+::: {.fragment}
+
+É composto por peneiras (superior e inferior) e ventilador (assistance fan).
+
+:::
+
+## Sistema de limpeza – peneiras
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+::: {.incremental}
+
+- **Peneira superior:** retém material grosso e conduz palha para trás;
+- **Peneira inferior:** faz a classificação final, deixando passar os grãos para o elevador;
+- A abertura das peneiras é ajustável conforme cultura e condição do material.
+
+:::
+
+:::
+
+::: {.column}
+
+::: {.fragment}
+
+![](imagens/peneiras.jpg){fig-align="center"}
+
+:::
+
+:::
+
+:::
+
+## Sistema de limpeza – ventilador
+<hr>
+
+::: {.fragment}
+
+O ventilador promove uma corrente de ar que sopra as impurezas leves (palha, poeira) para trás, enquanto os grãos, mais densos, caem através das peneiras.
+
+:::
+
+::: {.fragment}
+
+::: {layout-nrow=1}
+
+![](imagens/ventilador.jpg){fig-align="center"}
+
+![](imagens/ventilador2.jpg){fig-align="center"}
+
+:::
+
+:::
+
+## Elevador de grãos e tanque
+<hr>
+
+::: {.fragment}
+
+Os grãos limpos são recolhidos pelo elevador de grãos (com corrente e canecas) e armazenados no tanque da colheitadeira.
+
+:::
+
+::: {.fragment}
+
+Capacidades usuais de tanque: de 6.000 a 15.000 L (ou mais) nas máquinas atuais.
+
+:::
+
+## Sistema de descarga
+<hr>
+
+::: {.fragment}
+
+Permite transferir os grãos do tanque para um caminhão ou carreta em movimento, sem interromper a colheita.
+
+:::
+
+::: {.fragment}
+
+::: {layout-nrow=1}
+
+![](imagens/descarregador.jpg){fig-align="center"}
+
+![](imagens/descarga.jpg){fig-align="center"}
+
+:::
+
+:::
+
+## Manejo de resíduos
+<hr>
+
+[__Função__]{.fg style="--col: #e64173"}
+
+::: {.fragment}
+
+Triturar (picador) e/ou espalhar a palha e os restos culturais sobre a superfície do solo.
+
+:::
+
+::: {.fragment .incremental}
+
+- Facilita a decomposição e o plantio direto;
+- Reduz problemas sanitários e de pragas;
+- Chopper picador na saída da máquina, com ajuste de altura e padrão de corte.
+
+:::
+
+## Circuito geral da colheitadeira
+<hr>
+
+::: {.fragment}
+
+![](imagens/circuito_colheitadeira.png){fig-align="center"}
+
+:::
+
+::: {style="font-size:22px"}
+
+Fluxo da cultura: plataforma → alimentação → cilindro/concavo → separação → limpeza → elevador → tanque → descarga.
+
+:::
+
+# Ajustes e regulagens
+<hr>
+
+## Ajustes e regulagens
+<hr>
+
+Os principais ajustes de uma colheitadeira são:
+
+::: {.incremental}
+
+- Rotação do cilindro de trilha;
+- Folga entre cilindro e concavo;
+- Abertura das peneiras;
+- Velocidade e direção do ventilador;
+- Velocidade de avanço;
+- Altura de corte e regulagens da plataforma.
+
+:::
+
+## Ajuste – rotação do cilindro
+<hr>
+
+::: {.fragment}
+
+A rotação do cilindro é ajustada conforme a cultura e a umidade:
+
+::: {.incremental}
+
+- Soja (sementes grandes, sensíveis): rotações mais baixas (450 a 600 rpm);
+- Milho: rotações intermediárias;
+- Cereais de pequeno porte (trigo, arroz): rotações mais altas;
+- Rotação excessiva: quebra e dano mecânico aos grãos e à semente.
+
+:::
+
+:::
+
+## Ajuste – folga cilindro-concavo
+<hr>
+
+::: {.fragment}
+
+A folga (abertura) entre cilindro e concavo controla a intensidade da trilha.
+
+:::
+
+::: {.incremental}
+
+- Folga pequena (10 a 20 mm): trilha mais intensa, para grãos difíceis ou úmidos;
+- Folga grande (20 a 35 mm): trilha suave, para soja e sementes;
+- A regulagem deve ser feita de forma gradual e verificada em campo.
+
+:::
+
+## Ajuste – peneiras e ventilador
+<hr>
+
+::: {.incremental}
+
+- Peneira superior: ajustada para conduzir a palha sem deixar passar espigas inteiras;
+- Peneira inferior: ajustada para deixar cair os grãos com o mínimo de impurezas;
+- Ventilador: velocidade alta para material leve e seco; mais baixa quando há muita palha ou risco de soprar grãos para fora.
+
+:::
+
+::: {.fragment}
+
+O objetivo é obter grãos limpos com perdas mínimas no sistema de limpeza.
+
+:::
+
+## Ajuste – velocidade de avanço
+<hr>
+
+::: {.fragment}
+
+A velocidade de avanço deve ser compatível com a capacidade de processamento da máquina (material entrando por segundo).
+
+:::
+
+::: {.fragment}
+
+$$Capacidade~(t\,h^{-1}) = \frac{Largura~(m) \times V_{\text{avanço}}~(km\,h^{-1}) \times Produtividade~(t\,ha^{-1})}{10}$$
+
+:::
+
+::: {.fragment}
+
+Avanço excessivo: entupimento, perdas e qualidade ruim. Avanço lento: baixa eficiência e custo operacional elevado.
+
+:::
+
+## Ajuste – altura de corte
+<hr>
+
+::: {.fragment}
+
+A altura de corte deve ser a menor possível, compatível com a condição da cultura e do terreno.
+
+:::
+
+::: {.incremental}
+
+- Soja e feijão: próximo ao solo (5 a 15 cm), reduzindo perdas de espigas/vagens baixas;
+- Milho: acima do solo, evitando terra e pedras na plataforma;
+- Terrenos desnivelados exigem regulagem automática ou constante da plataforma.
+
+:::
+
+## Ajuste – plataforma de grãos
+<hr>
+
+::: {.incremental}
+
+- Rolo molinete: altura, avanço e posição;
+- Transportadores laterais: tensão e velocidade;
+- Facas de corte: afiação e troca de segmentos;
+- Nivelamento automático da plataforma em máquinas modernas.
+
+:::
+
+::: {.fragment}
+
+A plataforma bem regulada é decisiva para reduzir as perdas pré-trilha (cabeça de plataforma).
+
+:::
+
+# Perdas na colheita
+<hr>
+
+## Perdas na colheita
+<hr>
+
+[__Principais fontes de perda__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- Perda na plataforma (cabeça de plataforma): espigas, vagens e panículas não apanhadas;
+- Perda na trilha: grãos não desprendidos que saem com a palha;
+- Perda por grãos quebrados e danificados;
+- Perda no sistema de limpeza: grãos soprados para fora com as impurezas;
+- Perda por espigas inteiras no material processado.
+
+:::
+
+## Perdas na colheita
+<hr>
+
+::: {.fragment}
+
+Perdas totais aceitáveis: até 3% da produtividade (para soja, por exemplo, de 2 a 4 sacas por hectare em lavouras de 60 sc/ha).
+
+:::
+
+::: {.fragment}
+
+Toda e qualquer colheita apresenta perdas — o objetivo é mantê-las dentro do limite economicamente aceitável.
+
+:::
+
+## Medição de perdas
+<hr>
+
+::: {style="font-size:27px" .incremental}
+
+- Marcar área de avaliação (gabarito de 1 m² ou quadro de 0,5 m × 2,0 m);
+- Coletar os grãos/espigas perdidos no solo na área marcada, separando:
+  - perda de cabeça de plataforma (espigas/vagens inteiras à frente da máquina);
+  - perda na trilha e na limpeza (atrás da máquina);
+- Pesar ou contar os grãos coletados;
+- Repetir em vários pontos do talhão (mínimo de 10 avaliações);
+- Converter para kg/ha ou sacas/ha e para percentual da produtividade.
+
+:::
+
+## Medição de perdas – exemplo
+<hr>
+
+::: {.fragment}
+
+Em uma área de 1 m², foram encontrados 20 grãos de soja perdidos atrás da colheitadeira. Peso médio de 100 grãos: 18 g.
+
+:::
+
+::: {.fragment}
+
+Perda estimada:
+
+$$Perda~(kg\,ha^{-1}) = 20 \times \frac{10000}{1} \times \frac{18}{100} / 1000 = 36~kg\,ha^{-1}$$
+
+:::
+
+::: {.fragment}
+
+Produtividade de 3.000 kg/ha (50 sc/ha):
+
+$$Perda~(\%) = \frac{36}{3000} \times 100 = 1,2\%$$
+
+:::
+
+## Principais problemas observados em campo
+<hr>
+
+::: {.incremental}
+
+- Grãos quebrados ou esmagados (trilha excessiva);
+- Grãos não trilhados saindo com a palha (trilha insuficiente);
+- Muita impureza no tanque (limpeza mal regulada);
+- Perda de cabeça de plataforma (altura de corte inadequada, cultura caída);
+- Entupimento por avanço excessivo ou cultura úmida;
+- Poeira excessiva e condições desconfortáveis de trabalho.
+
+:::
+
+## Segurança na operação
+<hr>
+
+::: {.incremental}
+
+- Nunca realizar ajustes ou desentupimentos com a máquina em movimento;
+- Desligar o motor e aguardar a parada total dos mecanismos;
+- Atenção a partes móveis: cardãs, correntes, correias e engrenagens;
+- Utilizar o protetor de fogo e cuidados com poeira e grãos;
+- Atenção ao trânsito na estrada (sinalização, remoção de plataforma quando necessário).
+
+:::
+
+# Calibração e capacidade de campo
+<hr>
+
+## Calibração e capacidade de campo
+<hr>
+
+[__Capacidade teórica de campo__]{.fg style="--col: #e64173"}
+
+::: {.fragment}
+
+$$C_t~(ha\,h^{-1}) = \frac{Largura~(m) \times Velocidade~(km\,h^{-1})}{10}$$
+
+:::
+
+::: {.fragment}
+
+[__Capacidade efetiva__]{.fg style="--col: #e64173"} considera as perdas de tempo (manobras, descarga, ajustes, panes):
+
+$$C_e = C_t \times E_f$$
+
+em que $E_f$ é a eficiência de campo (usualmente 0,65 a 0,80 na colheita).
+
+:::
+
+## Calibração – exemplo
+<hr>
+
+::: {.fragment}
+
+Colheitadeira com plataforma de 9,0 m de largura, velocidade de avanço de 5 km h⁻¹, eficiência de campo de 70%.
+
+:::
+
+::: {.fragment}
+
+$$C_t = \frac{9,0 \times 5}{10} = 4,5~ha\,h^{-1}$$
+
+:::
+
+::: {.fragment}
+
+$$C_e = 4,5 \times 0,70 = 3,15~ha\,h^{-1}$$
+
+:::
+
+::: {.fragment}
+
+Em uma jornada de 10 horas efetivas: ~31,5 ha colhidos por dia.
+
+:::
+
+## Regulagem e calibração – passo a passo
+<hr>
+
+::: {style="font-size:27px" .incremental}
+
+- Verificar e ajustar a plataforma (altura de corte, molinete, facas);
+- Ajustar rotação do cilindro e folga do concavo conforme cultura e umidade;
+- Regular abertura das peneiras e velocidade do ventilador;
+- Definir velocidade de avanço compatível com a produtividade da lavoura;
+- Colher uma parcela e avaliar grãos quebrados, grãos não trilhados e impurezas no tanque;
+- Medir perdas atrás da máquina (cabeça de plataforma, trilha e limpeza);
+- Refinar os ajustes até atingir o equilíbrio perdas × qualidade;
+- Repetir a avaliação sempre que mudarem cultura, umidade ou condições de campo.
+
+:::
+
+# Colheitadeiras especiais e avanços tecnológicos
+<hr>
+
+## Colheitadeiras de cana-de-açúcar
+<hr>
+
+::: {.columns}
+
+::: {.column}
+
+::: {.incremental}
+
+- Máquinas autopropelidas dedicadas;
+- Cortam a cana na base, desfolham, picam (ou colhem cana inteira) e carregam o produto;
+- Modelos de base (cortam a cana no nível do solo) e de respaldo;
+- Alta capacidade: 30 a 60+ t h⁻¹.
+
+:::
+
+:::
+
+::: {.column}
+
+![](imagens/colhedora_cana.jpg){fig-align="center"}
+
+:::
+
+:::
+
+## Colhedoras de café e forrageiras
+<hr>
+
+::: {layout-nrow=1}
+
+![](imagens/colhedora_cafe.jpg){fig-align="center"}
+
+![](imagens/forrageira.jpg){fig-align="center"}
+
+:::
+
+::: {style="font-size:22px"}
+
+Colhedoras de café vibratórias e plataformas de captação; colhedoras forrageiras para grama e sorgo.
+
+:::
+
+## Avanços tecnológicos
+<hr>
+
+::: {.incremental}
+
+- Telemetria e agricultura de precisão (mapeamento de produtividade em tempo real);
+- Monitores de perda e sensores de umidade de grãos;
+- Plataformas automáticas com controle de altura e nivelamento;
+- Sistemas de condução semiautônomos e assistidos (GPS);
+- Rotores de maior capacidade e sistemas de separação híbridos (APS);
+- Plataformas draper e multi-crop (grãos e milho).
+
+:::
+
+## Custos de operação
+<hr>
+
+::: {.incremental}
+
+- Colheitadeiras representam alto investimento: R$ 1,5 a 4+ milhões;
+- Custos fixos elevados (depreciação, juros, seguro, armazenamento);
+- Custo operacional típico de colheita mecanizada: R$ 300 a 700/ha, conforme cultura e escala;
+- Decisão de compra vs. contratação deve considerar área colhida por safra.
+
+:::
+
+## Máquinas de colheita de grãos e sementes
+<hr>
+
+[__Resumo__]{.fg style="--col: #e64173"}
+
+::: {.incremental}
+
+- A colheitadeira realiza, em uma única operação, corte, alimentação, trilha, separação, limpeza, transporte e descarga;
+- O ajuste adequado (cilindro, concavo, peneiras, ventilador, avanço e plataforma) é fundamental;
+- Perdas aceitáveis de até 3% da produtividade;
+- A avaliação constante em campo é a melhor ferramenta de calibração.
+
+:::
+
+# Materiais
+<hr>
+
+## Materiais
+<hr>
+
+![](imagens/leitura_colheita.png){.absolute top=70 left=0 width="450" .fragment}
+
+![](imagens/leitura_colheita2.png){.absolute top=70 left=150 width="450" .fragment}
+
+![](imagens/leitura_colheita3.png){.absolute top=70 left=600 width="450" .fragment}
