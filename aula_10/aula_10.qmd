@@ -63,7 +63,7 @@ include-in-header:
 - Na agricultura primitiva, toda a colheita era **manual**: baixa capacidade operacional, viável apenas em pequenas propriedades de subsistência;
 - Com o aumento da população e a redução da mão de obra no campo, a colheita passou a ser mecanizada;
 - A primeira colhedora de cereais foi construída em **Michigan (EUA), em 1836**, por Moore e Hascall;
-- Não teve sucesso em Michigan, mas foi usada com êxito na **Califórnia em 1854**;
+- Não teve sucesso em Michigan, mas foi usada com êxito na **Califórnia, em 1854**;
 - Em **1880**, na Califórnia, iniciou-se a produção em escala comercial.
 
 :::
@@ -74,7 +74,7 @@ Fonte: Balastreire (2004), cap. 8.
 
 :::
 
-## Colheita manual vs. mecanizada
+## Colheita manual versus mecanizada
 <hr>
 
 ::: {.columns}
@@ -87,7 +87,7 @@ Fonte: Balastreire (2004), cap. 8.
 
 - Baixo rendimento operacional;
 - Alta demanda de mão de obra;
-- Colheita lenta: maior exposição ao clima;
+- Colheita lenta, com maior exposição ao clima.
 
 :::
 
@@ -101,7 +101,7 @@ Fonte: Balastreire (2004), cap. 8.
 
 - Alta capacidade de campo (ha h^-1^);
 - Colheita concentrada no momento ideal;
-- Exige regulagem, manutenção e operador treinado;
+- Exige regulagem, manutenção e operador treinado.
 
 :::
 
@@ -275,7 +275,7 @@ Cilindro com a largura da barra de corte, dividido em três seções:
 ::: {.incremental}
 
 - Duas seções laterais com **flanges helicoidais**, que conduzem o material ao centro;
-- Uma seção central com **dedos retráteis** regulável, que controla o fluxo de material para a máquina.
+- Uma seção central com **dedos retráteis reguláveis**, que controlam o fluxo de material para a máquina.
 
 :::
 
@@ -511,7 +511,7 @@ Após a trilha, resulta uma mistura de palha, grãos debulhados, palha triturada
 - A separação ocorre em três locais: **grelha do côncavo**, grelha sob o batedor e **saca-palhas**;
 - O saca-palhas tem de 3 a 5 seções com laterais em dente de serra e fundo em "escamas";
 - Movimento oscilante (árvores de manivelas): **curso de ~10 cm** e rotação ao redor de **200 rpm**;
-- Rotações maiores aumentam as perdas; rotações menores reduzem a alimentação e também aumentam perdas.
+- Rotações maiores aumentam as perdas; rotações menores reduzem a alimentação e também aumentam as perdas.
 
 :::
 
@@ -535,7 +535,7 @@ O batedor, localizado atrás do cilindro, retira a palha eventualmente retida no
 
 ::: {.fragment}
 
-Se, a colheitadeira tiver rotor não tera saca palhas
+Se a colheitadeira tiver rotor, não terá saca-palhas.
 
 :::
 
@@ -685,8 +685,8 @@ Na saída do saca-palhas, as máquinas modernas dispõem de **picador de palha**
 - **Programa MIC-Soja** (Monitoramento Integrado da Colheita da Soja), safra 2022/2023 – ação conjunta do **IDR-Paraná (IAPAR-EMATER)** e da **Embrapa Soja**, iniciada na safra 2018/2019;
 - **Região:** estado do **Paraná**, abrangendo as macrorregiões de atuação do IDR-Paraná (Oeste, Noroeste, Norte, Centro-Sul e Sudoeste);
 - **Amostragem:** **386 talhões** avaliados em propriedades rurais paranaenses, com três subamostras por talhão;
-- **Metodologia:** **Copo Medidor da Embrapa (CME)** – armação de corda de 2,0 m² (4,0 m × 0,5 m) posicionada após a passagem da colhedora; leitura direta da perda em sacas de 60 kg ha⁻¹;
-- **Tolerável:** 1 saca ha⁻¹; valores superiores são tratados como desperdício.
+- **Metodologia:** **Copo Medidor da Embrapa (CME)** – armação de corda de 2,0 m^2^ (4,0 m × 0,5 m) posicionada após a passagem da colhedora, com leitura direta da perda em sacas de 60 kg ha^-1^;
+- **Perda tolerável:** 1 saca ha^-1^; valores superiores são considerados desperdício.
 
 :::
 
@@ -699,7 +699,7 @@ Fonte: Delalibera, Possamai e Silveira (2024) – Informe Técnico nº 2, IDR-Pa
 ## Estudo de caso – Monitoramento de perdas na colheita da soja
 <hr>
 
-Diagrama de caixa de médias e desvios para as comparações das perdas de acordo com as  classes de idade das máquinas
+Diagrama de caixas (médias e desvios) para comparação das perdas de acordo com as classes de idade das máquinas
 
 ![](imagens/por_idade.png){fig-align="center"}
 
@@ -716,13 +716,12 @@ Diagrama de caixa de médias e desvios para as comparações das perdas de acord
 
 ::: {style="font-size:26px" .incremental}
 
-- Perda média estadual de 1,28 sc/ha (0,28 acima do tolerável = 16,8 kg ha desperdiçados);
+- Perda média estadual de 1,28 sc ha^-1^ (0,28 sc ha^-1^ acima do tolerável, ou seja, 16,8 kg ha^-1^ desperdiçados);
   - Equivalente a 1,9% da produtividade (~7,4 milhões de sacas perdidas no Paraná);
-- 48% das áreas ficaram dentro do limite tolerável (<= 1 sc/ha);
-- Perdas na plataforma respondem por até 75-85% do total;
-- Treinamento do operador reduz significativamente as perdas;
-  - 1,06 sc/ha (treinado) vs 1,40 sc/ha (sem treinamento);
-
+- 48% das áreas ficaram dentro do limite tolerável (≤ 1 sc ha^-1^);
+- Perdas na plataforma respondem por 75 a 85% do total;
+- Treinamento do operador reduz significativamente as perdas:
+  - 1,06 sc ha^-1^ (treinado) versus 1,40 sc ha^-1^ (sem treinamento).
 
 :::
 
@@ -794,7 +793,7 @@ Diagrama de caixa de médias e desvios para as comparações das perdas de acord
 
 ::: {.fragment}
 
-Faixas ideais para soja: grãos com 10–15% de umidade (Tabela 8.3 do livro).
+Faixa ideal para a soja: grãos com 10–15% de umidade (Tabela 8.3 do livro).
 
 :::
 
@@ -805,7 +804,7 @@ Faixas ideais para soja: grãos com 10–15% de umidade (Tabela 8.3 do livro).
 
 - Faça inicialmente a **avaliação das perdas naturais** (antes de passar a colhedora): demarque uma área de comprimento igual à largura de corte e largura mínima de 1 m e colete vagens e grãos no chão;
 - Para as **perdas na plataforma**, pare a colhedora em operação normal e dê marcha a ré (no máximo o comprimento da máquina); demarque a mesma área e colete os grãos soltos e as vagens;
-- Para as perdas de **trilha, separação e limpeza**, colete o material na traseira da máquina (de preferência com cortinas separadas para saca-palhas e peneiras);
+- Para as perdas de **trilha, separação e limpeza**, colete o material na traseira da máquina (de preferência com cortinas separadas para o saca-palhas e as peneiras);
 - Realize **no mínimo 5 repetições** (preferencialmente 7);
 - Pese os grãos e converta em kg ha^-1^ ou porcentagem.
 

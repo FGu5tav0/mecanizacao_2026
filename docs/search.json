@@ -1519,6 +1519,41 @@
     "text": "Exercício 4 - Colheita de milho\n\n\n\n\n\n\nUma colhedora de milho tem capacidade de campo teórica de 3,0 ha/h e eficiência de campo de 70%. A produtividade esperada é de 12.000 kg/ha e a área total a ser colhida é de 45 ha.\nEncontre:\n\nCapacidade de campo efetiva;\nCapacidade de manipulação (t/h);\nTempo total necessário para colher a área;\nQuantos dias de 8 h de trabalho serão necessários;"
   },
   {
+    "objectID": "aula_7/aula_7.html#resposta-1---colhedora-de-soja",
+    "href": "aula_7/aula_7.html#resposta-1---colhedora-de-soja",
+    "title": "Mecanização agrícola:",
+    "section": "Resposta 1 - Colhedora de soja",
+    "text": "Resposta 1 - Colhedora de soja\n\n\n\nTempos\n\nTp = 6 + 5 = 11 min\nTt = Te + Tp = 24 + 11 = 35 min = 0,583 h\n\nCapacidade de campo teórica\n\\[CCT = L~(m) \\times v~(m/h) = 5{,}0 \\times 4000 = 20.000~m^2/h\\]\n\\[CCT = \\frac{20.000}{10.000} = \\mathbf{2{,}0\\ ha/h}\\]\n\nCapacidade de campo efetiva\n\\[CCE = \\frac{A~(m^2)}{T_t~(h)} = \\frac{7.800}{0{,}583} = 13.371~m^2/h\\]\n\\[CCE = \\frac{13.371}{10.000} = \\mathbf{1{,}34\\ ha/h}\\]\nEficiência de campo\n\\[EF = \\frac{CCE}{CCT} = \\frac{1{,}34}{2{,}0} = \\mathbf{67\\%}\\]\n\n\nCapacidade de manipulação\n\\[CM = \\frac{Largura~(m) * velocidade~(m/h)* ef(decimal)*rendimento~(kg~ou~ton/ha)}{10000}\\] \\[CM= \\frac{5*4000*0,67*3600}{10000}= 4824~kg/h~(4,8~t/h)\\]"
+  },
+  {
+    "objectID": "aula_7/aula_7.html#resposta-2---semeadora",
+    "href": "aula_7/aula_7.html#resposta-2---semeadora",
+    "title": "Mecanização agrícola:",
+    "section": "Resposta 2 - Semeadora",
+    "text": "Resposta 2 - Semeadora\n\n\n\nTempos\n\nTp = 14 + 12 = 26 min\nTt = Te + Tp = 58 + 26 = 84 min = 1,40 h\n\nCapacidade de campo teórica\n\\[CCT = L~(m) \\times v~(m/h) = 4{,}5 \\times 5500 = 24.750~m^2/h\\]\n\\[CCT = \\frac{24.750}{10.000} = \\mathbf{2{,}475\\ ha/h}\\]\n\nCapacidade de campo efetiva\n\\[CCE = \\frac{A~(m^2)}{T_t~(h)} = \\frac{24.000}{1{,}40} = 17.143~m^2/h\\]\n\\[CCE = \\frac{17.143}{10.000} = \\mathbf{1{,}71\\ ha/h}\\]\nEficiência de campo\n\\[EF = \\frac{CCE}{CCT} = \\frac{1{,}71}{2{,}475} = \\mathbf{69\\%}\\]\n\n\nCapacidade de manipulação\n\\[CM = \\frac{Largura~(m) * velocidade~(m/h)* ef(decimal)*dose~(kg/ha)}{10000}\\] \\[CM= \\frac{4,5*5500*0,69*60}{10000}= 102,5~kg/h~de~sementes\\]"
+  },
+  {
+    "objectID": "aula_7/aula_7.html#resposta-3---pulverizador-autopropelido",
+    "href": "aula_7/aula_7.html#resposta-3---pulverizador-autopropelido",
+    "title": "Mecanização agrícola:",
+    "section": "Resposta 3 - Pulverizador autopropelido",
+    "text": "Resposta 3 - Pulverizador autopropelido\n\n\n\nTempos\n\nTp = 8 + 20 = 28 min\nTt = Te + Tp = 60 + 28 = 88 min = 1,467 h\n\nCapacidade de campo teórica\n\\[CCT = L~(m) \\times v~(m/h) = 18 \\times 7000 = 126.000~m^2/h\\]\n\\[CCT = \\frac{126.000}{10.000} = \\mathbf{12{,}6\\ ha/h}\\]\n\nCapacidade de campo efetiva\n\\[CCE = \\frac{A~(m^2)}{T_t~(h)} = \\frac{120.000}{1{,}467} = 81.818~m^2/h\\]\n\\[CCE = \\frac{81.818}{10.000} = \\mathbf{8{,}18\\ ha/h}\\]\nEficiência de campo\n\\[EF = \\frac{CCE}{CCT} = \\frac{8{,}18}{12{,}6} = \\mathbf{65\\%}\\]\n\n\nCapacidade de manipulação\n\\[CM = \\frac{Largura~(m) * velocidade~(m/h)* ef(decimal)*taxa~(L/ha)}{10000}\\] \\[CM= \\frac{18*7000*0,65*100}{10000}= 819~L/h~de~calda\\]"
+  },
+  {
+    "objectID": "aula_7/aula_7.html#resposta-4---colheita-de-milho",
+    "href": "aula_7/aula_7.html#resposta-4---colheita-de-milho",
+    "title": "Mecanização agrícola:",
+    "section": "Resposta 4 - Colheita de milho",
+    "text": "Resposta 4 - Colheita de milho\n\n\n\nCapacidade de campo efetiva\n\\[CCT = 3{,}0~ha/h \\times 10.000 = 30.000~m^2/h\\]\n\\[CCE = CCT \\times EF = 30.000 \\times 0{,}70 = 21.000~m^2/h\\]\n\\[CCE = \\frac{21.000}{10.000} = \\mathbf{2{,}1\\ ha/h}\\]\nTempo total necessário\n\\[T = \\frac{A~(m^2)}{CCE~(m^2/h)} = \\frac{450.000}{21.000} = \\mathbf{21{,}4\\ h}\\]\n\nDias de 8 h de trabalho\n\\[\\frac{21{,}4}{8} = 2{,}68 \\Rightarrow \\mathbf{3\\ dias}\\]\nCapacidade de manipulação\n\\[CM = \\frac{CCE~(m^2/h) * rendimento~(kg/ha)}{10000}\\]\n\\[CM = \\frac{21.000 \\times 12.000}{10.000} = 25.200~kg/h\\]\n\\[\\mathbf{CM = 25{,}2\\ t/h}\\]"
+  },
+  {
+    "objectID": "aula_7/aula_7.html#resumo-das-respostas",
+    "href": "aula_7/aula_7.html#resumo-das-respostas",
+    "title": "Mecanização agrícola:",
+    "section": "Resumo das respostas",
+    "text": "Resumo das respostas\n\n\n\n\n\nExercício\nCCT (ha/h)\nCCE (ha/h)\nEF (%)\nCM\n\n\n\n\n1 - Colhedora de soja\n2,0\n1,34\n67\n4,8 t/h\n\n\n2 - Semeadora\n2,475\n1,71\n69\n102,5 kg/h\n\n\n3 - Pulverizador\n12,6\n8,18\n65\n819 L/h\n\n\n4 - Colhedora de milho\n3,0\n2,1\n70\n25,2 t/h"
+  },
+  {
     "objectID": "aula_7/aula_7.html#máquinas-para-preparo-do-solo-1",
     "href": "aula_7/aula_7.html#máquinas-para-preparo-do-solo-1",
     "title": "Mecanização agrícola:",
@@ -6647,14 +6682,14 @@
     "href": "aula_10/aula_10.html#histórico",
     "title": "Mecanização agrícola:",
     "section": "Histórico",
-    "text": "Histórico\n\n\nNa agricultura primitiva, toda a colheita era manual: baixa capacidade operacional, viável apenas em pequenas propriedades de subsistência;\nCom o aumento da população e a redução da mão de obra no campo, a colheita passou a ser mecanizada;\nA primeira colhedora de cereais foi construída em Michigan (EUA), em 1836, por Moore e Hascall;\nNão teve sucesso em Michigan, mas foi usada com êxito na Califórnia em 1854;\nEm 1880, na Califórnia, iniciou-se a produção em escala comercial.\n\n\nFonte: Balastreire (2004), cap. 8."
+    "text": "Histórico\n\n\nNa agricultura primitiva, toda a colheita era manual: baixa capacidade operacional, viável apenas em pequenas propriedades de subsistência;\nCom o aumento da população e a redução da mão de obra no campo, a colheita passou a ser mecanizada;\nA primeira colhedora de cereais foi construída em Michigan (EUA), em 1836, por Moore e Hascall;\nNão teve sucesso em Michigan, mas foi usada com êxito na Califórnia, em 1854;\nEm 1880, na Califórnia, iniciou-se a produção em escala comercial.\n\n\nFonte: Balastreire (2004), cap. 8."
   },
   {
-    "objectID": "aula_10/aula_10.html#colheita-manual-vs.-mecanizada",
-    "href": "aula_10/aula_10.html#colheita-manual-vs.-mecanizada",
+    "objectID": "aula_10/aula_10.html#colheita-manual-versus-mecanizada",
+    "href": "aula_10/aula_10.html#colheita-manual-versus-mecanizada",
     "title": "Mecanização agrícola:",
-    "section": "Colheita manual vs. mecanizada",
-    "text": "Colheita manual vs. mecanizada\n\n\n\nManual\n\nBaixo rendimento operacional;\nAlta demanda de mão de obra;\nColheita lenta: maior exposição ao clima;\n\n\nMecanizada\n\nAlta capacidade de campo (ha h-1);\nColheita concentrada no momento ideal;\nExige regulagem, manutenção e operador treinado;"
+    "section": "Colheita manual versus mecanizada",
+    "text": "Colheita manual versus mecanizada\n\n\n\nManual\n\nBaixo rendimento operacional;\nAlta demanda de mão de obra;\nColheita lenta, com maior exposição ao clima.\n\n\nMecanizada\n\nAlta capacidade de campo (ha h-1);\nColheita concentrada no momento ideal;\nExige regulagem, manutenção e operador treinado."
   },
   {
     "objectID": "aula_10/aula_10.html#classificação-das-colheitadeiras-de-grãos",
@@ -6724,7 +6759,7 @@
     "href": "aula_10/aula_10.html#condutor-helicoidal-caracol",
     "title": "Mecanização agrícola:",
     "section": "Condutor helicoidal (caracol)",
-    "text": "Condutor helicoidal (caracol)\n\nCilindro com a largura da barra de corte, dividido em três seções:\n\nDuas seções laterais com flanges helicoidais, que conduzem o material ao centro;\nUma seção central com dedos retráteis regulável, que controla o fluxo de material para a máquina.\n\n\nEm seguida, o material é elevado até o mecanismo de trilha pelo alimentador (esteira com correntes e taliscas transversais)."
+    "text": "Condutor helicoidal (caracol)\n\nCilindro com a largura da barra de corte, dividido em três seções:\n\nDuas seções laterais com flanges helicoidais, que conduzem o material ao centro;\nUma seção central com dedos retráteis reguláveis, que controlam o fluxo de material para a máquina.\n\n\nEm seguida, o material é elevado até o mecanismo de trilha pelo alimentador (esteira com correntes e taliscas transversais)."
   },
   {
     "objectID": "aula_10/aula_10.html#tipos-de-plataforma-para-grãos",
@@ -6815,14 +6850,14 @@
     "href": "aula_10/aula_10.html#saca-palhas",
     "title": "Mecanização agrícola:",
     "section": "Saca-palhas",
-    "text": "Saca-palhas\n\nApós a trilha, resulta uma mistura de palha, grãos debulhados, palha triturada e grãos não debulhados.\n\nA separação ocorre em três locais: grelha do côncavo, grelha sob o batedor e saca-palhas;\nO saca-palhas tem de 3 a 5 seções com laterais em dente de serra e fundo em “escamas”;\nMovimento oscilante (árvores de manivelas): curso de ~10 cm e rotação ao redor de 200 rpm;\nRotações maiores aumentam as perdas; rotações menores reduzem a alimentação e também aumentam perdas.\n\n\nO batedor, localizado atrás do cilindro, retira a palha eventualmente retida no cilindro trilhador."
+    "text": "Saca-palhas\n\nApós a trilha, resulta uma mistura de palha, grãos debulhados, palha triturada e grãos não debulhados.\n\nA separação ocorre em três locais: grelha do côncavo, grelha sob o batedor e saca-palhas;\nO saca-palhas tem de 3 a 5 seções com laterais em dente de serra e fundo em “escamas”;\nMovimento oscilante (árvores de manivelas): curso de ~10 cm e rotação ao redor de 200 rpm;\nRotações maiores aumentam as perdas; rotações menores reduzem a alimentação e também aumentam as perdas.\n\n\nO batedor, localizado atrás do cilindro, retira a palha eventualmente retida no cilindro trilhador."
   },
   {
     "objectID": "aula_10/aula_10.html#saca-palhas-1",
     "href": "aula_10/aula_10.html#saca-palhas-1",
     "title": "Mecanização agrícola:",
     "section": "Saca-palhas",
-    "text": "Saca-palhas\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSe, a colheitadeira tiver rotor não tera saca palhas"
+    "text": "Saca-palhas\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSe a colheitadeira tiver rotor, não terá saca-palhas."
   },
   {
     "objectID": "aula_10/aula_10.html#saca-palhas-2",
@@ -6892,14 +6927,14 @@
     "href": "aula_10/aula_10.html#estudo-de-caso-monitoramento-de-perdas-na-colheita-da-soja",
     "title": "Mecanização agrícola:",
     "section": "Estudo de caso – Monitoramento de perdas na colheita da soja",
-    "text": "Estudo de caso – Monitoramento de perdas na colheita da soja\n\nEstudo e região utilizada\n\n\nPrograma MIC-Soja (Monitoramento Integrado da Colheita da Soja), safra 2022/2023 – ação conjunta do IDR-Paraná (IAPAR-EMATER) e da Embrapa Soja, iniciada na safra 2018/2019;\nRegião: estado do Paraná, abrangendo as macrorregiões de atuação do IDR-Paraná (Oeste, Noroeste, Norte, Centro-Sul e Sudoeste);\nAmostragem: 386 talhões avaliados em propriedades rurais paranaenses, com três subamostras por talhão;\nMetodologia: Copo Medidor da Embrapa (CME) – armação de corda de 2,0 m² (4,0 m × 0,5 m) posicionada após a passagem da colhedora; leitura direta da perda em sacas de 60 kg ha⁻¹;\nTolerável: 1 saca ha⁻¹; valores superiores são tratados como desperdício.\n\n\n\nFonte: Delalibera, Possamai e Silveira (2024) – Informe Técnico nº 2, IDR-Paraná."
+    "text": "Estudo de caso – Monitoramento de perdas na colheita da soja\n\nEstudo e região utilizada\n\n\nPrograma MIC-Soja (Monitoramento Integrado da Colheita da Soja), safra 2022/2023 – ação conjunta do IDR-Paraná (IAPAR-EMATER) e da Embrapa Soja, iniciada na safra 2018/2019;\nRegião: estado do Paraná, abrangendo as macrorregiões de atuação do IDR-Paraná (Oeste, Noroeste, Norte, Centro-Sul e Sudoeste);\nAmostragem: 386 talhões avaliados em propriedades rurais paranaenses, com três subamostras por talhão;\nMetodologia: Copo Medidor da Embrapa (CME) – armação de corda de 2,0 m2 (4,0 m × 0,5 m) posicionada após a passagem da colhedora, com leitura direta da perda em sacas de 60 kg ha-1;\nPerda tolerável: 1 saca ha-1; valores superiores são considerados desperdício.\n\n\n\nFonte: Delalibera, Possamai e Silveira (2024) – Informe Técnico nº 2, IDR-Paraná."
   },
   {
     "objectID": "aula_10/aula_10.html#estudo-de-caso-monitoramento-de-perdas-na-colheita-da-soja-1",
     "href": "aula_10/aula_10.html#estudo-de-caso-monitoramento-de-perdas-na-colheita-da-soja-1",
     "title": "Mecanização agrícola:",
     "section": "Estudo de caso – Monitoramento de perdas na colheita da soja",
-    "text": "Estudo de caso – Monitoramento de perdas na colheita da soja\n\nDiagrama de caixa de médias e desvios para as comparações das perdas de acordo com as classes de idade das máquinas"
+    "text": "Estudo de caso – Monitoramento de perdas na colheita da soja\n\nDiagrama de caixas (médias e desvios) para comparação das perdas de acordo com as classes de idade das máquinas"
   },
   {
     "objectID": "aula_10/aula_10.html#estudo-de-caso-monitoramento-de-perdas-na-colheita-da-soja-2",
@@ -6913,7 +6948,7 @@
     "href": "aula_10/aula_10.html#estudo-de-caso-monitoramento-de-perdas-na-colheita-da-soja-3",
     "title": "Mecanização agrícola:",
     "section": "Estudo de caso – Monitoramento de perdas na colheita da soja",
-    "text": "Estudo de caso – Monitoramento de perdas na colheita da soja\n\n\n\nPerda média estadual de 1,28 sc/ha (0,28 acima do tolerável = 16,8 kg ha desperdiçados);\n\nEquivalente a 1,9% da produtividade (~7,4 milhões de sacas perdidas no Paraná);\n\n48% das áreas ficaram dentro do limite tolerável (&lt;= 1 sc/ha);\nPerdas na plataforma respondem por até 75-85% do total;\nTreinamento do operador reduz significativamente as perdas;\n\n1,06 sc/ha (treinado) vs 1,40 sc/ha (sem treinamento);"
+    "text": "Estudo de caso – Monitoramento de perdas na colheita da soja\n\n\n\nPerda média estadual de 1,28 sc ha-1 (0,28 sc ha-1 acima do tolerável, ou seja, 16,8 kg ha-1 desperdiçados);\n\nEquivalente a 1,9% da produtividade (~7,4 milhões de sacas perdidas no Paraná);\n\n48% das áreas ficaram dentro do limite tolerável (≤ 1 sc ha-1);\nPerdas na plataforma respondem por 75 a 85% do total;\nTreinamento do operador reduz significativamente as perdas:\n\n1,06 sc ha-1 (treinado) versus 1,40 sc ha-1 (sem treinamento)."
   },
   {
     "objectID": "aula_10/aula_10.html#onde-ocorrem-as-perdas",
@@ -6934,14 +6969,14 @@
     "href": "aula_10/aula_10.html#umidade-dos-grãos",
     "title": "Mecanização agrícola:",
     "section": "Umidade dos grãos",
-    "text": "Umidade dos grãos\n\n\nUmidade muito alta: aumenta a quebra de grãos e reduz a qualidade;\nUmidade muito baixa: aumenta a deiscência das vagens e a debulha na plataforma;\nComo a umidade varia ao longo do dia, as regulagens devem ser revistas durante a jornada.\n\n\nFaixas ideais para soja: grãos com 10–15% de umidade (Tabela 8.3 do livro)."
+    "text": "Umidade dos grãos\n\n\nUmidade muito alta: aumenta a quebra de grãos e reduz a qualidade;\nUmidade muito baixa: aumenta a deiscência das vagens e a debulha na plataforma;\nComo a umidade varia ao longo do dia, as regulagens devem ser revistas durante a jornada.\n\n\nFaixa ideal para a soja: grãos com 10–15% de umidade (Tabela 8.3 do livro)."
   },
   {
     "objectID": "aula_10/aula_10.html#avaliação-das-perdas",
     "href": "aula_10/aula_10.html#avaliação-das-perdas",
     "title": "Mecanização agrícola:",
     "section": "Avaliação das perdas",
-    "text": "Avaliação das perdas\n\n\n\nFaça inicialmente a avaliação das perdas naturais (antes de passar a colhedora): demarque uma área de comprimento igual à largura de corte e largura mínima de 1 m e colete vagens e grãos no chão;\nPara as perdas na plataforma, pare a colhedora em operação normal e dê marcha a ré (no máximo o comprimento da máquina); demarque a mesma área e colete os grãos soltos e as vagens;\nPara as perdas de trilha, separação e limpeza, colete o material na traseira da máquina (de preferência com cortinas separadas para saca-palhas e peneiras);\nRealize no mínimo 5 repetições (preferencialmente 7);\nPese os grãos e converta em kg ha-1 ou porcentagem."
+    "text": "Avaliação das perdas\n\n\n\nFaça inicialmente a avaliação das perdas naturais (antes de passar a colhedora): demarque uma área de comprimento igual à largura de corte e largura mínima de 1 m e colete vagens e grãos no chão;\nPara as perdas na plataforma, pare a colhedora em operação normal e dê marcha a ré (no máximo o comprimento da máquina); demarque a mesma área e colete os grãos soltos e as vagens;\nPara as perdas de trilha, separação e limpeza, colete o material na traseira da máquina (de preferência com cortinas separadas para o saca-palhas e as peneiras);\nRealize no mínimo 5 repetições (preferencialmente 7);\nPese os grãos e converta em kg ha-1 ou porcentagem."
   },
   {
     "objectID": "aula_10/aula_10.html#exemplo-cálculo-de-perdas",
